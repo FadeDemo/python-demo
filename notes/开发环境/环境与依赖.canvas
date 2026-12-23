@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"acc5bfe434900ed1","type":"file","file":"开发环境/开发环境.md","subpath":"#按问题查找","x":-239,"y":-150,"width":478,"height":300,"color":"3"},
+		{"id":"afee1e1a211d8531","type":"file","file":"开发环境/创建虚拟环境.md","subpath":"#为什么要隔离","x":-705,"y":-100,"width":360,"height":200,"color":"5"},
+		{"id":"55fdf9d06bc18b44","type":"file","file":"开发环境/激活虚拟环境.md","subpath":"#激活脚本改了什么","x":-218,"y":-446,"width":436,"height":190,"color":"5"},
+		{"id":"32ed266feeab2cd2","type":"file","file":"开发环境/pip 包管理.md","subpath":"#包会装到哪里","x":345,"y":-100,"width":360,"height":200,"color":"4"},
+		{"id":"84bca64de5775be3","type":"file","file":"开发环境/依赖快照与项目声明.md","subpath":"#快照里有哪些包","x":-218,"y":256,"width":436,"height":190,"color":"4"},
+		{"id":"d7f53069be41138c","type":"file","file":"开发环境/环境命令速查.md","subpath":"#先选操作","x":-705,"y":640,"width":364,"height":252,"color":"5"},
+		{"id":"6e45b67da49c307f","type":"file","file":"开发环境/排查模块导入错误.md","subpath":"#先读错误的最后一行","x":-212,"y":640,"width":424,"height":252,"color":"2"},
+		{"id":"166a2610d5da69c6","type":"file","file":"开发环境/NumPy 导入实验.md","subpath":"#实验条件","x":341,"y":640,"width":364,"height":252,"color":"6"}
+	],
+	"edges":[
+		{"id":"e3c390a40b7114aa","fromNode":"acc5bfe434900ed1","fromSide":"left","toNode":"afee1e1a211d8531","toSide":"right","toEnd":"none"},
+		{"id":"7e02f3ac34082730","fromNode":"acc5bfe434900ed1","fromSide":"top","toNode":"55fdf9d06bc18b44","toSide":"bottom","toEnd":"none"},
+		{"id":"03af61cc5ca2f2ac","fromNode":"acc5bfe434900ed1","fromSide":"right","toNode":"32ed266feeab2cd2","toSide":"left","toEnd":"none"},
+		{"id":"b2b850aed5bc2ad3","fromNode":"acc5bfe434900ed1","fromSide":"bottom","toNode":"84bca64de5775be3","toSide":"top","toEnd":"none"},
+		{"id":"767d3c6de2c13df4","fromNode":"afee1e1a211d8531","fromSide":"top","toNode":"55fdf9d06bc18b44","toSide":"left","label":"选择当前环境","color":"5"},
+		{"id":"a3e00758eac4bbef","fromNode":"55fdf9d06bc18b44","fromSide":"right","toNode":"32ed266feeab2cd2","toSide":"top","label":"用这个 Python 装包","color":"5"},
+		{"id":"7519dee93a216290","fromNode":"32ed266feeab2cd2","fromSide":"bottom","toNode":"84bca64de5775be3","toSide":"right","label":"导出已安装版本","color":"4"},
+		{"id":"6cfb880ed206ae37","fromNode":"84bca64de5775be3","fromSide":"left","toNode":"afee1e1a211d8531","toSide":"bottom","label":"在新环境中还原","color":"4"},
+		{"id":"f48fbcc8a8011444","fromNode":"84bca64de5775be3","fromSide":"bottom","toNode":"6e45b67da49c307f","toSide":"top","label":"还原后仍无法导入","color":"2"},
+		{"id":"e8d9cf3506097b72","fromNode":"d7f53069be41138c","fromSide":"right","toNode":"6e45b67da49c307f","toSide":"left","label":"查到了包","color":"5"},
+		{"id":"139a098b635208cc","fromNode":"6e45b67da49c307f","fromSide":"right","toNode":"166a2610d5da69c6","toSide":"left","label":"复现错误","color":"6"}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"000000000000a101","type":"file","file":"开发环境/激活虚拟环境.md","subpath":"#激活脚本改了什么","x":-818,"y":-542,"width":406,"height":200,"color":"5"},
+		{"id":"000000000000a102","type":"file","file":"解释器/启动解释器.md","subpath":"#选择启动方式","x":-260,"y":-605,"width":520,"height":326,"color":"6"},
+		{"id":"000000000000a103","type":"file","file":"解释器/交互模式.md","subpath":"#上一次的结果","x":410,"y":-597,"width":430,"height":310,"color":"6"},
+		{"id":"000000000000a104","type":"file","file":"解释器/源文件编码.md","subpath":"#先看文件怎么保存","x":-818,"y":-150,"width":406,"height":300,"color":"4"},
+		{"id":"000000000000a105","type":"file","file":"解释器/解释器.md","subpath":"#按问题查找","x":-260,"y":-150,"width":520,"height":300,"color":"3"},
+		{"id":"000000000000a106","type":"file","file":"解释器/命令行参数与脚本入口.md","subpath":"#参数从哪里开始","x":410,"y":-150,"width":430,"height":300,"color":"4"},
+		{"id":"000000000000a107","type":"file","file":"开发环境/NumPy 导入实验.md","subpath":"#实验条件","x":-818,"y":320,"width":406,"height":244,"color":"5"},
+		{"id":"000000000000a108","type":"file","file":"解释器/模块搜索与缓存.md","subpath":"#先看实际导入的文件","x":-260,"y":282,"width":520,"height":320,"color":"6"},
+		{"id":"000000000000a109","type":"file","file":"开发环境/排查模块导入错误.md","subpath":"#先读错误的最后一行","x":410,"y":320,"width":430,"height":244,"color":"2"}
+	],
+	"edges":[
+		{"id":"000000000000b101","fromNode":"000000000000a101","fromSide":"right","toNode":"000000000000a102","toSide":"left","label":"选定环境","color":"6"},
+		{"id":"000000000000b102","fromNode":"000000000000a102","fromSide":"right","toNode":"000000000000a103","toSide":"left","label":"逐句运行","color":"6"},
+		{"id":"000000000000b103","fromNode":"000000000000a105","fromSide":"top","toNode":"000000000000a102","toSide":"bottom","label":"查命令","color":"6"},
+		{"id":"000000000000b104","fromNode":"000000000000a105","fromSide":"left","toNode":"000000000000a104","toSide":"right","label":"读取源码","color":"4"},
+		{"id":"000000000000b105","fromNode":"000000000000a105","fromSide":"right","toNode":"000000000000a106","toSide":"left","label":"传入参数","color":"4"},
+		{"id":"000000000000b106","fromNode":"000000000000a105","fromSide":"bottom","toNode":"000000000000a108","toSide":"top","label":"导入模块","color":"6"},
+		{"id":"000000000000b107","fromNode":"000000000000a108","fromSide":"left","toNode":"000000000000a107","toSide":"right","label":"验证路径","color":"5"},
+		{"id":"000000000000b108","fromNode":"000000000000a108","fromSide":"right","toNode":"000000000000a109","toSide":"left","label":"导入失败","color":"2"}
+	]
+}

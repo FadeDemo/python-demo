@@ -34,3 +34,8 @@ htmlcov/
 # .vscode/ is committed to share the Python interpreter config
 .vscode/*
 !.vscode/settings.json
+
+# Local Obsidian settings and open panes
+/notes/.obsidian/app.json
+/notes/.obsidian/core-plugins.json
+/notes/.obsidian/workspace*.json

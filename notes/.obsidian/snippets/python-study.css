@@ -1,0 +1,377 @@
+/* Only the Python notes opt in, via cssclasses or py- callouts. */
+:is(.python-home, .python-guide) {
+  --file-line-width: 860px;
+  --h1-size: 1.68em;
+  --h2-size: 1.19em;
+  --h3-size: 1.05em;
+  --link-color: light-dark(#116b6d, #73d9cc);
+  --link-color-hover: light-dark(#0c505e, #b0f6e7);
+  --link-decoration: none;
+  --link-decoration-hover: underline;
+}
+.python-home .metadata-container,
+.python-guide.markdown-preview-view .metadata-container,
+:is(.python-home, .python-guide) .inline-title {
+  display: none !important;
+}
+.python-home .internal-query-header {
+  display: none;
+}
+.python-home .internal-query {
+  border-top: none;
+  padding-block: 0;
+}
+.python-home .internal-query .search-result-container {
+  border-radius: 10px;
+}
+.python-home .internal-query .search-result-file-matched-text {
+  color: var(--link-color);
+  background: rgba(52, 173, 157, 0.12);
+  border-radius: 4px;
+}
+.python-home .internal-query .search-result-file-match {
+  line-height: 1.75;
+}
+.python-home {
+  --heading-spacing: 1.3rem;
+  --p-spacing: 0.85rem;
+}
+.python-home :is(h2, .cm-header-2) {
+  letter-spacing: 0.035em;
+}
+.python-guide .markdown-embed {
+  border: 0;
+  padding: 0;
+}
+.python-guide .markdown-embed-title {
+  display: none;
+}
+.python-guide .markdown-embed .embed-block-wrapper {
+  padding: 0;
+}
+.python-guide .markdown-embed-link {
+  right: -1.5em;
+}
+.python-guide .markdown-embed pre {
+  margin-block: 4px;
+}
+/* The banner is an ordinary callout if the snippet is disabled. */
+.callout[data-callout="py-hero"] {
+  --callout-icon: lucide-orbit;
+  --callout-color: 143, 239, 216;
+  --link-color: #effffd;
+  --link-color-hover: white;
+  --bold-color: #f6fffd;
+  margin: 0 0 1rem;
+  padding: 24px 30px 26px;
+  border: 0;
+  border-radius: 18px;
+  background:
+    radial-gradient(ellipse at 88% 70%, #16575f 0%, transparent 55%),
+    linear-gradient(119deg, #102338, #123244 65%, #153248);
+  color: white;
+  position: relative;
+  isolation: isolate;
+}
+.callout[data-callout="py-hero"]::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 48%;
+  pointer-events: none;
+  z-index: -1;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22210%22%20viewBox%3D%220%200%20400%20210%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22dot%22%20width%3D%2216%22%20height%3D%2216%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%221%22%20cy%3D%221%22%20r%3D%220.85%22%20fill%3D%22%23c2ffea%22%20opacity%3D%22.24%22%2F%3E%3C%2Fpattern%3E%3CradialGradient%20id%3D%22light%22%3E%3Cstop%20stop-color%3D%22%2364e3c8%22%20stop-opacity%3D%22.33%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%234acebc%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22210%22%20fill%3D%22url(%23dot)%22%2F%3E%3Ccircle%20fill%3D%22url(%23light)%22%20r%3D%22133%22%20cx%3D%22231%22%20cy%3D%22105%22%2F%3E%3Cg%20stroke%3D%22%238fe6db%22%20fill%3D%22none%22%3E%3Cellipse%20cx%3D%22231%22%20cy%3D%22105%22%20rx%3D%22166%22%20ry%3D%2257%22%20transform%3D%22rotate(-23%20231%20105)%22%20opacity%3D%22.62%22%2F%3E%3Cellipse%20cx%3D%22231%22%20cy%3D%22105%22%20rx%3D%22143%22%20ry%3D%2248%22%20transform%3D%22rotate(27%20231%20105)%22%20opacity%3D%22.38%22%2F%3E%3Ccircle%20r%3D%2284%22%20cx%3D%22231%22%20cy%3D%22105%22%20stroke-dasharray%3D%222%205%22%20opacity%3D%22.55%22%2F%3E%3Ccircle%20cx%3D%22231%22%20cy%3D%22105%22%20r%3D%2237%22%20opacity%3D%22.42%22%2F%3E%3Cpath%20d%3D%22M118%20159%20231%20105%20294%2050%20341%20139%20231%20105%20155%2045%22%20opacity%3D%22.42%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%2388f8d9%22%3E%3Ccircle%20cx%3D%22231%22%20cy%3D%22105%22%20r%3D%2225%22%20opacity%3D%22.18%22%2F%3E%3Ccircle%20cx%3D%22231%22%20cy%3D%22105%22%20r%3D%2211%22%2F%3E%3Ccircle%20cx%3D%22118%22%20cy%3D%22159%22%20r%3D%226%22%2F%3E%3Ccircle%20cx%3D%22155%22%20cy%3D%2245%22%20r%3D%224.5%22%2F%3E%3Ccircle%20cx%3D%22341%22%20cy%3D%22139%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22124%22%20r%3D%223.2%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23ffcc7c%22%3E%3Ccircle%20cx%3D%22294%22%20cy%3D%2250%22%20r%3D%2213%22%20opacity%3D%22.18%22%2F%3E%3Ccircle%20cx%3D%22294%22%20cy%3D%2250%22%20r%3D%226%22%2F%3E%3Ccircle%20cx%3D%22204%22%20cy%3D%22184%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%22365%22%20cy%3D%2224%22%20r%3D%223%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")
+    no-repeat right center/contain;
+  mask-image: linear-gradient(90deg, transparent, black 26%);
+}
+.callout[data-callout="py-hero"] .callout-title {
+  font: 600 12px/1.5 var(--font-monospace);
+  letter-spacing: 0.14em;
+  gap: 10px;
+}
+.callout[data-callout="py-hero"] .callout-content {
+  overflow: visible;
+}
+.callout[data-callout="py-hero"] p {
+  margin: 0;
+}
+.callout[data-callout="py-hero"] strong {
+  display: block;
+  font-size: clamp(1.55rem, 3.4vw, 2.05rem);
+  font-weight: 690;
+  line-height: 1.26;
+  letter-spacing: 0.04em;
+  margin: 12px 0 20px;
+}
+.callout[data-callout="py-hero"] a.internal-link {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.7;
+  text-decoration: none;
+  padding: 5px 12px;
+  border: 1px solid #80dfca66;
+  background: #ffffff0a;
+  color: #edfffd;
+  border-radius: 8px;
+}
+.callout[data-callout="py-hero"] a:first-child {
+  background: #aaf5db;
+  border-color: transparent;
+  color: #0a3942;
+}
+.callout[data-callout="py-hero"] a:hover {
+  background: #e4fff7;
+  color: #0b3541;
+}
+/* The vault overview and the individual topic pages share the same layout. */
+.python-overview .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-library;
+  --callout-color: 166, 213, 255;
+  background:
+    radial-gradient(ellipse at 78% 64%, #314b88, transparent 57%),
+    linear-gradient(110deg, #0e2038, #182d54 65%, #1b244d);
+}
+.python-overview .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22210%22%20viewBox%3D%220%200%20400%20210%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22grid%22%20width%3D%2216%22%20height%3D%2216%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%221%22%20fill%3D%22%23b1d9ff%22%20opacity%3D%22.21%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22top%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23b6fffb%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2369a7ff%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22side%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%235993fa%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%234349a1%22%2F%3E%3C%2FlinearGradient%3E%3Cpath%20id%3D%22tile%22%20d%3D%22M-65%20-4%20-7%20-34%20Q0%20-37%207%20-34%20L65%20-4%20Q73%200%2065%204%20L7%2034%20Q0%2037%20-7%2034%20L-65%204%20Q-73%200%20-65%20-4Z%22%2F%3E%3C%2Fdefs%3E%3Cpath%20fill%3D%22url(%23grid)%22%20d%3D%22M0%200H400V210H0z%22%2F%3E%3Cg%20transform%3D%22translate(232%20105)%22%3E%3Cg%20stroke%3D%22%239fceff%22%20stroke-opacity%3D%22.6%22%20fill%3D%22none%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M-25%20-40%20-104%20-81%20-147%20-59M34%20-36%2095%20-68%20141%20-44M56%2021%20122%2055%2086%2074M-26%2041%20-97%2078%20-162%2044%22%2F%3E%3Cpath%20d%3D%22M-62%20-16%20-142%2025%20-193%20-1%20M-106%207%20-135%20-8%20-156%203%20M46%2024%20124%20-16%20145%20-5M-74%2066%20-57%2075%22%20stroke-dasharray%3D%223%204%22%2F%3E%3Cuse%20href%3D%22%23tile%22%20transform%3D%22scale(1.9)%22%20opacity%3D%22.37%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%237ededc%22%3E%3Ccircle%20cx%3D%22-104%22%20cy%3D%22-81%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%22-147%22%20cy%3D%22-59%22%20r%3D%224.5%22%2F%3E%3Ccircle%20cx%3D%22141%22%20cy%3D%22-44%22%20r%3D%223.6%22%2F%3E%3Ccircle%20cx%3D%22-97%22%20cy%3D%2278%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22124%22%20cy%3D%22-16%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%2286%22%20cy%3D%2274%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%22-135%22%20cy%3D%22-8%22%20r%3D%223%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23ffcf75%22%20stroke%3D%22%23ffcf75%22%20stroke-opacity%3D%22.18%22%20stroke-width%3D%2211%22%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22-68%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22-142%22%20cy%3D%2225%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22122%22%20cy%3D%2255%22%20r%3D%224%22%2F%3E%3C%2Fg%3E%3Cuse%20href%3D%22%23tile%22%20y%3D%2225%22%20fill%3D%22url(%23side)%22%20stroke%3D%22%237396ff%22%2F%3E%3Cuse%20href%3D%22%23tile%22%20y%3D%222%22%20fill%3D%22url(%23side)%22%20stroke%3D%22%239bceff%22%2F%3E%3Cuse%20href%3D%22%23tile%22%20y%3D%22-21%22%20fill%3D%22url(%23top)%22%20stroke%3D%22%23c9fbff%22%2F%3E%3Cpath%20d%3D%22m-15%20-25%20-13%207%2013%207m30%20-20%2013%207%20-13%207M8%20-33%20-8%20-9%22%20fill%3D%22none%22%20stroke%3D%22%23244779%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.python-overview .callout[data-callout="py-hero"] a:first-child {
+  background: #ffdb8d;
+  color: #192b4c;
+}
+.python-overview .callout[data-callout="py-hero"] a:first-child:hover {
+  background: #ffe9bc;
+}
+.python-interpreter .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-square-terminal;
+  --callout-color: 216, 203, 255;
+  background:
+    radial-gradient(ellipse at 77% 65%, #513d88, transparent 55%),
+    linear-gradient(115deg, #171936, #2c2450 65%, #251c46);
+}
+.python-interpreter .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20210%22%20width%3D%22400%22%20height%3D%22210%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22p%22%20width%3D%2216%22%20height%3D%2216%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%221%22%20fill%3D%22%23d3c7ff%22%20opacity%3D%22.27%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22bg%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23554386%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23231d4b%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22edge%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23efe5ff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238a72d8%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cpath%20fill%3D%22url(%23p)%22%20d%3D%22M0%200H400V210H0z%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23bdaaff%22%20stroke-opacity%3D%22.58%22%20stroke-width%3D%221.3%22%3E%3Cpath%20d%3D%22M41%2072h53l26%2027h65M47%20148h43l28-27h43M251%2077h76l22-23h25M262%20131h63l23%2022h39%22%2F%3E%3Cpath%20d%3D%22M100%2033h32l24%2024M299%20108h64M128%20171h38l24-25M287%20141l37%2036h34%22%20stroke-dasharray%3D%224%205%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23fcb688%22%3E%3Ccircle%20cx%3D%2294%22%20cy%3D%2272%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%22363%22%20cy%3D%22108%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%22166%22%20cy%3D%22171%22%20r%3D%223%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%2394f1eb%22%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%22148%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%22349%22%20cy%3D%2254%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%22348%22%20cy%3D%22153%22%20r%3D%223%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(132%2047)%22%3E%3Crect%20x%3D%2212%22%20y%3D%2212%22%20width%3D%22178%22%20height%3D%22108%22%20rx%3D%2214%22%20fill%3D%22%2334246b%22%20stroke%3D%22%239a7ef6%22%20opacity%3D%22.65%22%2F%3E%3Crect%20width%3D%22178%22%20height%3D%22108%22%20rx%3D%2214%22%20fill%3D%22url(%23bg)%22%20stroke%3D%22url(%23edge)%22%20stroke-width%3D%221.6%22%2F%3E%3Cpath%20d%3D%22M0%2028h178%22%20stroke%3D%22%23c6b6ff%22%20stroke-opacity%3D%22.58%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2214%22%20r%3D%223%22%20fill%3D%22%23ffa18f%22%2F%3E%3Ccircle%20cx%3D%2227%22%20cy%3D%2214%22%20r%3D%223%22%20fill%3D%22%23ffd290%22%2F%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2214%22%20r%3D%223%22%20fill%3D%22%23a1f2df%22%2F%3E%3Cg%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22m25%2054%2010%209-10%209m19-18%2010%209-10%209m19-18%2010%209-10%209%22%20stroke%3D%22%23acfbec%22%20stroke-width%3D%225%22%2F%3E%3Cpath%20d%3D%22M88%2074h25%22%20stroke%3D%22%23ffc395%22%20stroke-width%3D%225%22%2F%3E%3Cpath%20d%3D%22M148%2011h13%22%20stroke%3D%22%23b0a0df%22%20stroke-width%3D%222%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.python-interpreter .callout[data-callout="py-hero"] a:first-child {
+  background: #ffd2af;
+  color: #291944;
+}
+.python-interpreter .callout[data-callout="py-hero"] a:first-child:hover {
+  background: #ffe5d0;
+}
+.python-interpreter .callout[data-callout="py-path"] a.internal-link,
+.callout[data-callout="py-topic"][data-callout-metadata="interpreter"] a {
+  --link-color: light-dark(#614595, #cab8ff);
+}
+.callout[data-callout="py-topic"][data-callout-metadata="interpreter"] {
+  --callout-icon: lucide-square-terminal;
+  --callout-color: 135, 102, 202;
+}
+.callout[data-callout="py-topic"] {
+  --callout-icon: lucide-terminal;
+  --callout-color: 31, 157, 137;
+  container-type: inline-size;
+  position: relative;
+  border: 1px solid rgba(var(--callout-color), 0.3);
+  border-radius: 14px;
+  padding: 18px 20px 18px 72px;
+  background: rgba(var(--callout-color), 0.055);
+}
+.callout[data-callout="py-topic"]:hover {
+  border-color: rgba(var(--callout-color), 0.65);
+}
+.callout[data-callout="py-topic"] .callout-icon {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 10px;
+  border-radius: 11px;
+  background: rgba(var(--callout-color), 0.13);
+}
+.callout[data-callout="py-topic"] .callout-title a {
+  color: var(--text-normal);
+  font-weight: 650;
+  position: static;
+}
+.callout[data-callout="py-topic"] .callout-title a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.callout[data-callout="py-topic"] p {
+  margin: 6px 0 0;
+  font-size: 0.88em;
+  color: var(--text-muted);
+}
+.callout[data-callout="py-topic"] .callout-content a {
+  position: relative;
+  font-weight: 550;
+}
+@container (min-width: 440px) {
+  .callout[data-callout="py-topic"] p:first-child {
+    padding-right: 120px;
+  }
+  .callout[data-callout="py-topic"] p:last-child {
+    position: absolute;
+    top: 50%;
+    right: 22px;
+    transform: translateY(-50%);
+    margin: 0;
+    padding: 6px 12px;
+    border-radius: 8px;
+    background: rgba(var(--callout-color), 0.09);
+  }
+}
+/* Three destinations; the whole card is a link. */
+.callout:is([data-callout="py-actions"], [data-callout="py-path"]) {
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: 0;
+  overflow: visible;
+}
+.callout:is([data-callout="py-actions"], [data-callout="py-path"])
+  > .callout-title {
+  display: none;
+}
+.callout[data-callout="py-actions"] > .callout-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(205px, 100%), 1fr));
+  gap: 12px;
+  overflow: visible;
+}
+.callout[data-callout="py-cli"] {
+  --callout-icon: lucide-terminal;
+  --callout-color: 31, 157, 137;
+}
+.callout[data-callout="py-fix"] {
+  --callout-icon: lucide-bug;
+  --callout-color: 222, 134, 51;
+}
+.callout[data-callout="py-run"] {
+  --callout-icon: lucide-flask-conical;
+  --callout-color: 121, 108, 212;
+}
+.callout[data-callout="py-actions"] .callout {
+  position: relative;
+  margin: 0;
+  padding: 18px;
+  background: rgba(var(--callout-color), 0.07);
+  border: 1px solid rgba(var(--callout-color), 0.24);
+  border-radius: 14px;
+  transition:
+    background 0.14s,
+    border-color 0.14s;
+}
+.callout[data-callout="py-actions"] .callout:hover {
+  border-color: rgba(var(--callout-color), 0.7);
+  background: rgba(var(--callout-color), 0.12);
+}
+.callout[data-callout="py-actions"] .callout-title {
+  align-items: center;
+  gap: 10px;
+}
+.callout[data-callout="py-actions"] .callout-icon {
+  color: rgb(var(--callout-color));
+  background: rgba(var(--callout-color), 0.13);
+  padding: 7px;
+  border-radius: 9px;
+}
+.callout[data-callout="py-actions"] a.internal-link {
+  color: var(--text-normal);
+  font-weight: 650;
+  text-decoration: none;
+  position: static;
+}
+.callout[data-callout="py-actions"] a.internal-link::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+.callout[data-callout="py-actions"] p {
+  margin: 10px 0 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.callout[data-callout="py-path"] .callout-content {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 13px;
+  padding: 0 18px;
+}
+.callout[data-callout="py-path"] ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  counter-reset: step;
+}
+.callout[data-callout="py-path"] li {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  padding: 10px 0;
+  font-size: 0.91em;
+  color: var(--text-muted);
+  margin: 0;
+  counter-increment: step;
+}
+.callout[data-callout="py-path"] li + li {
+  border-top: 1px solid var(--background-modifier-border);
+}
+.callout[data-callout="py-path"] li::before {
+  content: counter(step, decimal-leading-zero);
+  width: 34px;
+  color: var(--text-faint);
+  font: 500 12px var(--font-monospace);
+}
+.callout[data-callout="py-path"] .list-bullet {
+  display: none;
+}
+.callout[data-callout="py-path"] a.internal-link {
+  color: var(--link-color);
+  text-decoration: none;
+  min-width: 135px;
+  font-weight: 600;
+}
+.callout[data-callout="py-path"] a.internal-link:hover {
+  text-decoration: underline;
+}
+.canvas-node .callout[data-callout="py-path"] .callout-content {
+  padding: 0;
+  border: none;
+}
+.canvas-node .callout[data-callout="py-path"] li {
+  display: block;
+  padding: 7px 0;
+}
+.canvas-node .callout[data-callout="py-path"] li::before {
+  margin-right: 0.5em;
+}
+.canvas-node .callout[data-callout="py-path"] a.internal-link {
+  min-width: unset;
+}
+@container (max-width: 615px) {
+  .callout[data-callout="py-hero"] {
+    padding: 18px;
+  }
+  .callout[data-callout="py-hero"]::after {
+    opacity: 0.3;
+    width: 34%;
+  }
+  .callout[data-callout="py-actions"] > .callout-content {
+    grid-template-columns: 1fr;
+  }
+  .callout[data-callout="py-actions"] .callout {
+    padding: 12px;
+  }
+  .callout[data-callout="py-path"] li {
+    display: block;
+  }
+  .callout[data-callout="py-path"] li::before {
+    margin-right: 8px;
+  }
+  .callout[data-callout="py-path"] a.internal-link {
+    min-width: auto;
+    margin-right: 0.3em;
+  }
+}
