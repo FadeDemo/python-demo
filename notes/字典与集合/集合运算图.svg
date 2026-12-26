@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="516" viewBox="0 0 888 516" role="img" aria-labelledby="title desc">
+  <title id="title">集合交、并、差与对称差</title>
+  <desc id="desc">紫色表示选中的字母。左圈独有 b、d、r，两圈共有 a、c，右圈独有 l、m、z。交集选中间，并集选全部，差集选左侧独有部分，对称差集选两侧独有部分。</desc>
+  <defs>
+    <clipPath id="right">
+      <circle cx="54" r="84"/>
+    </clipPath>
+    <style>
+      svg { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; fill: #31264d }
+      .op, .letters, .set { text-anchor: middle; font-size: 21px; font-weight: 600; font-family: Menlo, Consolas, monospace }
+      .op, .set text { fill: #533584 }
+      .set { font-size: 20px }
+      .letters text { font-family: Menlo, Consolas, monospace }
+      .off { fill: #f0edf8 }
+      .on { fill: #6745bd }
+      .rim { fill: none; stroke: #907bc8; stroke-width: 1.6 }
+    </style>
+  </defs>
+  <g transform="translate(4 4)">
+    <rect width="432" height="246" rx="20" fill="#fbfaff" stroke="#ded8ef" stroke-width="1.5"/>
+    <text x="24" y="38" font-size="24" font-weight="700">交集</text>
+    <rect x="306" y="12" width="106" height="36" rx="10" fill="#ebe6fc"/>
+    <text class="op" x="359" y="37">A &amp; B</text>
+    <g transform="translate(216 147)">
+      <circle cx="-54" r="84" class="off"/>
+      <circle cx="54" r="84" class="off"/>
+      <circle cx="-54" r="84" class="on" clip-path="url(#right)"/>
+      <circle cx="-54" r="84" class="rim"/>
+      <circle cx="54" r="84" class="rim"/>
+      <g class="set">
+        <text x="-145" y="-43">A</text>
+        <text x="145" y="-43">B</text>
+      </g>
+      <g class="letters">
+        <text x="-86" y="7" fill="#585371">b d r</text>
+        <text x="0" y="7" fill="#fff">a c</text>
+        <text x="86" y="7" fill="#585371">l m z</text>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(452 4)">
+    <rect width="432" height="246" rx="20" fill="#fbfaff" stroke="#ded8ef" stroke-width="1.5"/>
+    <text x="24" y="38" font-size="24" font-weight="700">并集</text>
+    <rect x="306" y="12" width="106" height="36" rx="10" fill="#ebe6fc"/>
+    <text class="op" x="359" y="37">A | B</text>
+    <g transform="translate(216 147)">
+      <circle cx="-54" r="84" class="off"/>
+      <circle cx="54" r="84" class="off"/>
+      <circle cx="-54" r="84" class="on"/>
+      <circle cx="54" r="84" class="on"/>
+      <circle cx="-54" r="84" class="rim"/>
+      <circle cx="54" r="84" class="rim"/>
+      <g class="set">
+        <text x="-145" y="-43">A</text>
+        <text x="145" y="-43">B</text>
+      </g>
+      <g class="letters">
+        <text x="-86" y="7" fill="#fff">b d r</text>
+        <text x="0" y="7" fill="#fff">a c</text>
+        <text x="86" y="7" fill="#fff">l m z</text>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(4 266)">
+    <rect width="432" height="246" rx="20" fill="#fbfaff" stroke="#ded8ef" stroke-width="1.5"/>
+    <text x="24" y="38" font-size="24" font-weight="700">差集</text>
+    <rect x="306" y="12" width="106" height="36" rx="10" fill="#ebe6fc"/>
+    <text class="op" x="359" y="37">A − B</text>
+    <g transform="translate(216 147)">
+      <circle cx="-54" r="84" class="off"/>
+      <circle cx="54" r="84" class="off"/>
+      <circle cx="-54" r="84" class="on"/>
+      <circle cx="54" r="84" class="off"/>
+      <circle cx="-54" r="84" class="rim"/>
+      <circle cx="54" r="84" class="rim"/>
+      <g class="set">
+        <text x="-145" y="-43">A</text>
+        <text x="145" y="-43">B</text>
+      </g>
+      <g class="letters">
+        <text x="-86" y="7" fill="#fff">b d r</text>
+        <text x="0" y="7" fill="#585371">a c</text>
+        <text x="86" y="7" fill="#585371">l m z</text>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(452 266)">
+    <rect width="432" height="246" rx="20" fill="#fbfaff" stroke="#ded8ef" stroke-width="1.5"/>
+    <text x="24" y="38" font-size="24" font-weight="700">对称差集</text>
+    <rect x="306" y="12" width="106" height="36" rx="10" fill="#ebe6fc"/>
+    <text class="op" x="359" y="37">A ^ B</text>
+    <g transform="translate(216 147)">
+      <circle cx="-54" r="84" class="off"/>
+      <circle cx="54" r="84" class="off"/>
+      <path class="on" fill-rule="evenodd" d="M-138 0a84 84 0 1 0 168 0a84 84 0 1 0-168 0M-30 0a84 84 0 1 0 168 0a84 84 0 1 0-168 0"/>
+      <circle cx="-54" r="84" class="rim"/>
+      <circle cx="54" r="84" class="rim"/>
+      <g class="set">
+        <text x="-145" y="-43">A</text>
+        <text x="145" y="-43">B</text>
+      </g>
+      <g class="letters">
+        <text x="-86" y="7" fill="#fff">b d r</text>
+        <text x="0" y="7" fill="#585371">a c</text>
+        <text x="86" y="7" fill="#fff">l m z</text>
+      </g>
+    </g>
+  </g>
+</svg>

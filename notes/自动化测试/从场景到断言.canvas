@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"0000000000010000","type":"file","file":"自动化测试/用 doctest 和 unittest 验证平均值.md","subpath":"#让文档里的例子参与测试","x":-905,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010001","type":"file","file":"自动化测试/从行为设计测试.md","subpath":"#从用户能观察到的结果写起","x":-240,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010002","type":"file","file":"自动化测试/测试替身与 patch.md","subpath":"#先把客户端当作参数传进来","x":425,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010003","type":"file","file":"自动化测试/参数化与测试夹具.md","subpath":"#固定文档，改变查询","x":-905,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010004","type":"file","file":"自动化测试/检索测试实验.md","subpath":"#把断言放在可观察的结果上","x":-240,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010005","type":"file","file":"自动化测试/验证异常与日志.md","subpath":"#先检查抛出的异常","x":425,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010007","type":"file","file":"自动化测试/选择测试与排查失败.md","subpath":"#先缩小范围","x":-240,"y":449,"width":484,"height":305,"color":"6"}
+	],
+	"edges":[
+		{"id":"0000000000010064","fromNode":"0000000000010001","fromSide":"left","toNode":"0000000000010000","toSide":"right","label":"文档示例","color":"5"},
+		{"id":"0000000000010065","fromNode":"0000000000010001","fromSide":"right","toNode":"0000000000010002","toSide":"left","label":"隔离依赖","color":"5"},
+		{"id":"0000000000010066","fromNode":"0000000000010001","fromSide":"bottom","toNode":"0000000000010004","toSide":"top","label":"写下预期","color":"4"},
+		{"id":"0000000000010067","fromNode":"0000000000010004","fromSide":"left","toNode":"0000000000010003","toSide":"right","label":"更换输入","color":"4"},
+		{"id":"0000000000010068","fromNode":"0000000000010004","fromSide":"right","toNode":"0000000000010005","toSide":"left","label":"失败路径","color":"4"},
+		{"id":"0000000000010069","fromNode":"0000000000010004","fromSide":"bottom","toNode":"0000000000010007","toSide":"top","label":"筛选执行","color":"6"}
+	]
+}

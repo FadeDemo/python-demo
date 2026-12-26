@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="按键分组并把每对数字的平均值合并到结果中" width="740" height="262" viewBox="0 0 740 262">
+  <title>按键分组并把每对数字的平均值合并到结果中</title>
+  <rect width="100%" height="100%" rx="18" fill="#101f34"/>
+  <g font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#e5f0ff" font-size="16">
+    <text x="109" y="39" fill="#e4f0ff" font-size="16">按 x 分组</text>
+    <text x="371" y="39" fill="#e4f0ff" font-size="16">分别计算均值</text>
+    <text x="627" y="39" fill="#e4f0ff" font-size="16">按索引合并</text>
+    <g transform="translate(0 60)">
+      <rect x="34" width="158" height="43" rx="9" fill="#79dfe0" opacity=".13"/>
+      <rect x="550" width="156" height="43" rx="9" fill="#79dfe0" opacity=".13"/>
+      <text x="62" y="28" fill="#79dfe0" font-size="18">a</text>
+      <text x="112" y="28" fill="#e4f0ff" font-size="16">2</text>
+      <text x="161" y="28" fill="#e4f0ff" font-size="16">4</text>
+      <text x="370" y="28" fill="#e4f0ff" font-size="16">(2 + 4) ÷ 2</text>
+      <text x="586" y="28" fill="#79dfe0" font-size="18">a</text>
+      <text x="662" y="28" fill="#79dfe0" font-size="19">3.0</text>
+      <path d="M207 21h68l-7-6m7 6l-7 6m198-6h68l-7-6m7 6l-7 6" fill="none" stroke="#79dfe0" stroke-width="2"/>
+    </g>
+    <g transform="translate(0 120)">
+      <rect x="34" width="158" height="43" rx="9" fill="#ffcd93" opacity=".13"/>
+      <rect x="550" width="156" height="43" rx="9" fill="#ffcd93" opacity=".13"/>
+      <text x="62" y="28" fill="#ffcd93" font-size="18">b</text>
+      <text x="112" y="28" fill="#e4f0ff" font-size="16">0</text>
+      <text x="161" y="28" fill="#e4f0ff" font-size="16">5</text>
+      <text x="370" y="28" fill="#e4f0ff" font-size="16">(0 + 5) ÷ 2</text>
+      <text x="586" y="28" fill="#ffcd93" font-size="18">b</text>
+      <text x="662" y="28" fill="#ffcd93" font-size="19">2.5</text>
+      <path d="M207 21h68l-7-6m7 6l-7 6m198-6h68l-7-6m7 6l-7 6" fill="none" stroke="#ffcd93" stroke-width="2"/>
+    </g>
+    <g transform="translate(0 180)">
+      <rect x="34" width="158" height="43" rx="9" fill="#c5b1ff" opacity=".13"/>
+      <rect x="550" width="156" height="43" rx="9" fill="#c5b1ff" opacity=".13"/>
+      <text x="62" y="28" fill="#c5b1ff" font-size="18">c</text>
+      <text x="112" y="28" fill="#e4f0ff" font-size="16">5</text>
+      <text x="161" y="28" fill="#e4f0ff" font-size="16">10</text>
+      <text x="370" y="28" fill="#e4f0ff" font-size="16">(5 + 10) ÷ 2</text>
+      <text x="586" y="28" fill="#c5b1ff" font-size="18">c</text>
+      <text x="662" y="28" fill="#c5b1ff" font-size="19">7.5</text>
+      <path d="M207 21h68l-7-6m7 6l-7 6m198-6h68l-7-6m7 6l-7 6" fill="none" stroke="#c5b1ff" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

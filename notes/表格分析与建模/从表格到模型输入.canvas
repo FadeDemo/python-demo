@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"0000000000010000","type":"file","file":"表格分析与建模/从记录创建表格.md","subpath":"#字典的一个键对应一列","x":-905,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010001","type":"file","file":"表格分析与建模/选列与索引.md","subpath":"#先看括号内是名字还是列表","x":-240,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010002","type":"file","file":"表格分析与建模/分组与聚合.md","subpath":"#从六行数到三组均值","x":425,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010003","type":"file","file":"表格分析与建模/合并表格与键对齐.md","subpath":"#先写下两边的键","x":-905,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010004","type":"file","file":"表格分析与建模/缺失值的删除与填充.md","subpath":"#只检查建索引需要的字段","x":-240,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010005","type":"file","file":"表格分析与建模/映射与独热编码.md","subpath":"#给无序类别各留一列","x":425,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010006","type":"file","file":"表格分析与建模/Notebook 输出与交互绘图.md","subpath":"#在三个单元里各跑一次","x":-905,"y":449,"width":484,"height":305,"color":"6"},
+		{"id":"0000000000010007","type":"file","file":"表格分析与建模/绘制散点与预测线.md","subpath":"#看同一面积处的纵向距离","x":-240,"y":449,"width":484,"height":305,"color":"6"},
+		{"id":"0000000000010008","type":"file","file":"表格分析与建模/标准化与区间缩放.md","subpath":"#先用四行拟合，留一行验证","x":425,"y":449,"width":484,"height":305,"color":"6"}
+	],
+	"edges":[
+		{"id":"0000000000010064","fromNode":"0000000000010000","fromSide":"right","toNode":"0000000000010001","toSide":"left","label":"按列取值","color":"5"},
+		{"id":"0000000000010065","fromNode":"0000000000010001","fromSide":"right","toNode":"0000000000010002","toSide":"left","label":"按组统计","color":"5"},
+		{"id":"0000000000010066","fromNode":"0000000000010000","fromSide":"bottom","toNode":"0000000000010003","toSide":"top","label":"合并两表","color":"4"},
+		{"id":"0000000000010067","fromNode":"0000000000010003","fromSide":"right","toNode":"0000000000010004","toSide":"left","label":"未匹配的键","color":"4"},
+		{"id":"0000000000010068","fromNode":"0000000000010001","fromSide":"bottom","toNode":"0000000000010004","toSide":"top","label":"筛选记录","color":"4"},
+		{"id":"0000000000010069","fromNode":"0000000000010004","fromSide":"right","toNode":"0000000000010005","toSide":"left","label":"处理类别","color":"4"},
+		{"id":"000000000001006a","fromNode":"0000000000010005","fromSide":"bottom","toNode":"0000000000010008","toSide":"top","label":"处理数值","color":"6"},
+		{"id":"000000000001006b","fromNode":"0000000000010008","fromSide":"left","toNode":"0000000000010007","toSide":"right","label":"查看模型结果","color":"6"},
+		{"id":"000000000001006c","fromNode":"0000000000010006","fromSide":"right","toNode":"0000000000010007","toSide":"left","label":"展示图形","color":"6"}
+	]
+}

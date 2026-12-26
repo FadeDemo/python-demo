@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="452" viewBox="0 0 860 452" role="img" aria-labelledby="title desc">
+  <title id="title">一个整数只走一个分支</title>
+  <desc id="desc">青色路径追踪输入 12，三个条件都为假，走到 More。输入负数时只执行第一支，即使改成零也不再判断。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 19px; text-anchor: middle; font-weight: 550; fill: #283b50 }
+      .code { font-family: Menlo, Consolas, monospace; font-size: 19px; font-weight: 600 }
+      .note { font-size: 17px; fill: #576d80 }
+      .tag { font-size: 17px; font-weight: 650; fill: #0b746d }
+      .warm { fill: #a43c28 }
+      .node { fill: #fff; stroke: #aab8c8; stroke-width: 1.8 }
+      .pick { fill: #e4f5f1; stroke: #44a296; stroke-width: 1.8 }
+      .stop { fill: #fff0e8; stroke: #e2916b; stroke-width: 1.8 }
+      .flow, .exit, .branch { fill: none; stroke-width: 2.6; stroke-linejoin: round; stroke-linecap: round }
+      .flow { stroke: #107d76; marker-end: url(#green) }
+      .exit { stroke: #c75534; marker-end: url(#red) }
+      .branch { stroke: #7b8fa3; marker-end: url(#gray) }
+    </style>
+    <marker id="green" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path fill="#107d76" d="M0 0L8 4 0 8 2 4Z"/>
+    </marker>
+    <marker id="red" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path fill="#c75534" d="M0 0L8 4 0 8 2 4Z"/>
+    </marker>
+    <marker id="gray" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path fill="#7b8fa3" d="M0 0L8 4 0 8 2 4Z"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="858" height="450" rx="22" fill="#f6f8fb" stroke="#dce5ed"/>
+  <text class="tag" x="226" y="34">输入 12，沿青色箭头走</text>
+  <text class="note" x="635" y="34">命中一项就返回</text>
+  <path class="flow" d="M226 45V66"/>
+  <g transform="translate(0 108)">
+    <text class="code" x="54" y="6">if</text>
+    <path class="pick" d="M226 -39L355 0 226 39 97 0Z"/>
+    <text class="code" x="226" y="6">x &lt; 0</text>
+    <path class="branch" d="M357 0H466"/>
+    <text class="note" x="412" y="-9">是</text>
+    <rect class="node" x="471" y="-32" width="328" height="64" rx="13"/>
+    <text class="code" x="635" y="-5">x = 0</text>
+    <text class="note" x="635" y="19">Negative changed to zero</text>
+    <path class="flow" d="M226 40V59"/>
+    <text class="tag" x="255" y="55">否</text>
+  </g>
+  <g transform="translate(0 209)">
+    <text class="code" x="54" y="6">elif</text>
+    <path class="pick" d="M226 -39L355 0 226 39 97 0Z"/>
+    <text class="code" x="226" y="6">x == 0</text>
+    <path class="branch" d="M357 0H466"/>
+    <text class="note" x="412" y="-9">是</text>
+    <rect class="node" x="471" y="-32" width="328" height="64" rx="13"/>
+    <text class="code" x="635" y="6">Zero</text>
+    <path class="flow" d="M226 40V59"/>
+    <text class="tag" x="255" y="55">否</text>
+  </g>
+  <g transform="translate(0 310)">
+    <text class="code" x="54" y="6">elif</text>
+    <path class="pick" d="M226 -39L355 0 226 39 97 0Z"/>
+    <text class="code" x="226" y="6">x == 1</text>
+    <path class="branch" d="M357 0H466"/>
+    <text class="note" x="412" y="-9">是</text>
+    <rect class="node" x="471" y="-32" width="328" height="64" rx="13"/>
+    <text class="code" x="635" y="6">Single</text>
+    <path class="flow" d="M226 40V93H466"/>
+    <text class="tag" x="255" y="72">否</text>
+  </g>
+  <text class="code" x="54" y="409">else</text>
+  <rect class="pick" x="471" y="375" width="328" height="56" rx="13"/>
+  <text class="code" x="635" y="409">More</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 286" role="img" aria-label="从底层的单元测试到上层的端到端测试，涉及的组件逐渐增加">
+  <rect width="710" height="286" rx="18" fill="#151f39"/>
+  <g text-anchor="middle" font-family="system-ui, sans-serif">
+    <path d="M292 18h126l62 72H230Z" fill="#fad596"/>
+    <path d="M220 102h270l62 72H158Z" fill="#93e0cd"/>
+    <path d="M148 186h414l68 79H80Z" fill="#99cfff"/>
+    <g font-size="19" fill="#142741" font-weight="bold">
+      <text x="355" y="48">端到端测试</text>
+      <text x="355" y="133">集成测试</text>
+      <text x="355" y="220">单元测试</text>
+    </g>
+    <g font-size="15" fill="#183651">
+      <text x="355" y="73">命令行到结果</text>
+      <text x="355" y="159">读真实文件再检索</text>
+      <text x="355" y="247">只检查输入和匹配结果</text>
+    </g>
+    <path d="M58 247V48l-6 8m6-8 6 8M652 48v199l-6-8m6 8 6-8" fill="none" stroke="#a1bdd9" stroke-width="2"/>
+    <g fill="#e7f0ff" font-size="15">
+      <text x="100" y="31">涉及组件更多</text>
+      <text x="612" y="31">通常运行更快</text>
+    </g>
+  </g>
+</svg>

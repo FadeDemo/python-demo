@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"000000000000c901","type":"file","file":"错误与异常处理/异常传播.md","subpath":"#异常从哪一层传回来","x":-1024,"y":-1050,"width":568,"height":408,"color":"4"},
+		{"id":"000000000000c900","type":"file","file":"错误与异常处理/语法错误与异常.md","subpath":"#语法正确也会出错","x":-284,"y":-1050,"width":568,"height":408,"color":"1"},
+		{"id":"000000000000c902","type":"file","file":"错误与异常处理/内置异常.md","subpath":"#继承关系","x":456,"y":-1050,"width":568,"height":408,"color":"1"},
+		{"id":"000000000000c906","type":"file","file":"错误与异常处理/资源清理.md","subpath":"#离开 try 时先执行 finally","x":-1024,"y":-516,"width":568,"height":408,"color":"3"},
+		{"id":"000000000000c903","type":"file","file":"错误与异常处理/捕获异常.md","subpath":"#先看整条路径","x":-284,"y":-516,"width":568,"height":408,"color":"2"},
+		{"id":"000000000000c905","type":"file","file":"错误与异常处理/异常对象与异常参数.md","subpath":"#先看抛出异常时传了什么","x":456,"y":-516,"width":568,"height":408,"color":"5"},
+		{"id":"000000000000c907","type":"file","file":"错误与异常处理/异常链.md","subpath":"#三个属性分别记了什么","x":-1024,"y":18,"width":568,"height":408,"color":"6"},
+		{"id":"000000000000c904","type":"file","file":"错误与异常处理/主动抛出异常.md","subpath":"#raise 后面跟实例或类","x":-284,"y":18,"width":568,"height":408,"color":"6"},
+		{"id":"000000000000c908","type":"file","file":"错误与异常处理/KeyError.md","subpath":"#复现接口返回的两种结果","x":456,"y":18,"width":568,"height":408,"color":"5"},
+		{"id":"000000000000c909","type":"file","file":"错误与异常处理/自定义异常.md","subpath":"#只想区分错误类型时","x":-1024,"y":552,"width":568,"height":408,"color":"6"},
+		{"id":"000000000000c90a","type":"file","file":"错误与异常处理/异常组.md","subpath":"#为什么只打印一次 OSErrors","x":-284,"y":552,"width":568,"height":408,"color":"4"},
+		{"id":"000000000000c90b","type":"file","file":"错误与异常处理/异常附注.md","subpath":"#捕获以后追加说明","x":456,"y":552,"width":568,"height":408,"color":"4"}
+	],
+	"edges":[
+		{"id":"000000000000d901","fromNode":"000000000000c900","fromSide":"left","toNode":"000000000000c901","toSide":"right","label":"看调用栈","color":"4"},
+		{"id":"000000000000d902","fromNode":"000000000000c900","fromSide":"right","toNode":"000000000000c902","toSide":"left","label":"查类型","color":"1"},
+		{"id":"000000000000d903","fromNode":"000000000000c900","fromSide":"bottom","toNode":"000000000000c903","toSide":"top","label":"在这里处理","color":"2"},
+		{"id":"000000000000d904","fromNode":"000000000000c901","fromSide":"bottom","toNode":"000000000000c906","toSide":"top","label":"传播前清理","color":"3"},
+		{"id":"000000000000d905","fromNode":"000000000000c903","fromSide":"left","toNode":"000000000000c906","toSide":"right","label":"退出时清理","color":"3"},
+		{"id":"000000000000d906","fromNode":"000000000000c903","fromSide":"right","toNode":"000000000000c905","toSide":"left","label":"取对象","color":"5"},
+		{"id":"000000000000d907","fromNode":"000000000000c903","fromSide":"bottom","toNode":"000000000000c904","toSide":"top","label":"重新抛出","color":"6"},
+		{"id":"000000000000d908","fromNode":"000000000000c905","fromSide":"bottom","toNode":"000000000000c908","toSide":"top","label":"查看缺键","color":"5"},
+		{"id":"000000000000d909","fromNode":"000000000000c904","fromSide":"left","toNode":"000000000000c907","toSide":"right","label":"注明原因","color":"6"},
+		{"id":"000000000000d90a","fromNode":"000000000000c907","fromSide":"bottom","toNode":"000000000000c909","toSide":"top","label":"换成业务异常","color":"6"},
+		{"id":"000000000000d90b","fromNode":"000000000000c904","fromSide":"bottom","toNode":"000000000000c90a","toSide":"top","label":"一起报告","color":"4"},
+		{"id":"000000000000d90c","fromNode":"000000000000c90a","fromSide":"right","toNode":"000000000000c90b","toSide":"left","label":"加附注","color":"4"},
+		{"id":"000000000000d90d","fromNode":"000000000000c908","fromSide":"bottom","toNode":"000000000000c90b","toSide":"top","label":"保留消息","color":"4"}
+	]
+}

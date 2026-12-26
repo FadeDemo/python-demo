@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="486" viewBox="0 0 960 486" role="img" aria-labelledby="title desc">
+  <title id="title">常见内置异常的继承关系</title>
+  <desc id="desc">BaseException 下面有 KeyboardInterrupt、SystemExit、GeneratorExit 和 Exception。Exception 下面有 LookupError、OSError、ArithmeticError、ValueError、NameError、ImportError 等分支，以及直接继承它的 TypeError、AttributeError、AssertionError 等。</desc>
+  <style>
+    text { font: 15px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #3b2234; }
+    .code { font: 600 13px Menlo, Consolas, monospace; }
+    .big { font: 600 17px Menlo, Consolas, monospace; }
+    .cap { font-size: 14px; fill: #7b5566; }
+    .white { fill: #fff; }
+    .peach { fill: #ffd1a7; }
+    .line { stroke: #b88a96; stroke-width: 2; fill: none; }
+  </style>
+  <rect width="960" height="486" rx="19" fill="#fbf3f1"/>
+  <rect x="360" y="18" width="240" height="48" rx="12" fill="#3b2234"/>
+  <text x="480" y="48" text-anchor="middle" class="big peach">BaseException</text>
+  <path class="line" d="M480 66v18H124v20M480 84H316v20M480 84H488v20M480 84H788v20"/>
+  <g text-anchor="middle">
+    <rect x="24" y="104" width="200" height="44" rx="10" fill="#efe1e6"/>
+    <text x="124" y="131" class="code">KeyboardInterrupt</text>
+    <rect x="236" y="104" width="160" height="44" rx="10" fill="#efe1e6"/>
+    <text x="316" y="131" class="code">SystemExit</text>
+    <rect x="408" y="104" width="160" height="44" rx="10" fill="#efe1e6"/>
+    <text x="488" y="131" class="code">GeneratorExit</text>
+    <text x="296" y="174" class="cap">except Exception 接不住这三类</text>
+    <rect x="640" y="104" width="296" height="44" rx="12" fill="#a83646"/>
+    <text x="788" y="132" class="big white">Exception</text>
+    <text x="788" y="174" class="cap">大多数程序错误都从这里派生</text>
+  </g>
+  <path class="line" d="M788 148v8M788 182v14H98v20M254 196v20M410 196v20M566 196v20M722 196v20M878 196H788"/>
+  <path class="line" d="M878 196v20"/>
+  <g text-anchor="middle">
+    <g transform="translate(98 0)">
+      <rect x="-74" y="216" width="148" height="36" rx="9" fill="#f3c9c0"/>
+      <text y="239" class="code">LookupError</text>
+      <rect x="-74" y="262" width="148" height="30" rx="8" fill="#fff"/>
+      <text y="282" class="code">KeyError</text>
+      <rect x="-74" y="300" width="148" height="30" rx="8" fill="#fff"/>
+      <text y="320" class="code">IndexError</text>
+    </g>
+    <g transform="translate(254 0)">
+      <rect x="-74" y="216" width="148" height="36" rx="9" fill="#f3c9c0"/>
+      <text y="239" class="code">OSError</text>
+      <rect x="-74" y="262" width="148" height="30" rx="8" fill="#fff"/>
+      <text y="282" class="code">FileNotFoundError</text>
+      <rect x="-74" y="300" width="148" height="30" rx="8" fill="#fff"/>
+      <text y="320" class="code">TimeoutError</text>
+    </g>
+    <g transform="translate(410 0)">
+      <rect x="-74" y="216" width="148" height="36" rx="9" fill="#f3c9c0"/>
+      <text y="239" class="code">ArithmeticError</text>
+      <rect x="-74" y="262" width="148" height="30" rx="8" fill="#fff"/>
+      <text y="282" class="code">ZeroDivisionError</text>
+    </g>
+    <g transform="translate(566 0)">
+      <rect x="-74" y="216" width="148" height="36" rx="9" fill="#f3c9c0"/>
+      <text y="239" class="code">ValueError</text>
+      <rect x="-74" y="262" width="148" height="30" rx="8" fill="#fff"/>
+      <text y="282" class="code">UnicodeError</text>
+      <rect x="-74" y="300" width="148" height="30" rx="8" fill="#fff"/>
+      <text y="320" class="code" style="font-size:12px">UnicodeDecodeError</text>
+    </g>
+    <g transform="translate(722 0)">
+      <rect x="-74" y="216" width="148" height="36" rx="9" fill="#f3c9c0"/>
+      <text y="239" class="code">NameError</text>
+      <rect x="-74" y="262" width="148" height="30" rx="8" fill="#fff"/>
+      <text y="282" class="code">UnboundLocalError</text>
+    </g>
+    <g transform="translate(878 0)">
+      <rect x="-74" y="216" width="148" height="36" rx="9" fill="#f3c9c0"/>
+      <text y="239" class="code">ImportError</text>
+      <rect x="-74" y="262" width="148" height="30" rx="8" fill="#fff"/>
+      <text y="282" class="code" style="font-size:12px">ModuleNotFoundError</text>
+    </g>
+  </g>
+  <rect x="24" y="352" width="912" height="112" rx="14" fill="#f4e6e3"/>
+  <text x="44" y="382" class="cap">下面这些也直接继承 Exception，没有中间的父类</text>
+  <g text-anchor="middle">
+    <rect x="44" y="400" width="148" height="34" rx="9" fill="#fff"/>
+    <text x="118" y="422" class="code">TypeError</text>
+    <rect x="200" y="400" width="148" height="34" rx="9" fill="#fff"/>
+    <text x="274" y="422" class="code">AttributeError</text>
+    <rect x="356" y="400" width="148" height="34" rx="9" fill="#fff"/>
+    <text x="430" y="422" class="code">StopIteration</text>
+    <rect x="512" y="400" width="148" height="34" rx="9" fill="#fff"/>
+    <text x="586" y="422" class="code">RuntimeError</text>
+    <rect x="668" y="400" width="120" height="34" rx="9" fill="#fff"/>
+    <text x="728" y="422" class="code">SyntaxError</text>
+    <rect x="796" y="400" width="120" height="34" rx="9" fill="#fff"/>
+    <text x="856" y="422" class="code" style="font-size:12px">AssertionError</text>
+  </g>
+</svg>

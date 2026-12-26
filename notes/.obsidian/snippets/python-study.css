@@ -167,6 +167,368 @@
   --callout-icon: lucide-square-terminal;
   --callout-color: 135, 102, 202;
 }
+.python-numbers .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-calculator;
+  --callout-color: 255, 206, 163;
+  background:
+    radial-gradient(ellipse at 86% 66%, #944237, transparent 55%),
+    linear-gradient(115deg, #251a34, #492039 65%, #62293b);
+}
+.python-numbers .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20410%20176%22%20width%3D%22410%22%20height%3D%22176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22g%22%20width%3D%2216%22%20height%3D%2216%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%221%22%20cy%3D%221%22%20r%3D%22.95%22%20fill%3D%22%23ffbc92%22%20opacity%3D%22.36%22%2F%3E%3C%2Fpattern%3E%3CradialGradient%20id%3D%22h%22%3E%3Cstop%20stop-color%3D%22%23ffbb76%22%20stop-opacity%3D%22.58%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ff916d%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3ClinearGradient%20id%3D%22ar%22%3E%3Cstop%20stop-color%3D%22%23f5979e%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffe1a3%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cpath%20fill%3D%22url(%23g)%22%20d%3D%22M0%200h410v176H0z%22%2F%3E%3Cg%20transform%3D%22translate(0%206)%22%3E%3Cpath%20stroke%3D%22%23ffd499%22%20stroke-opacity%3D%22.6%22%20d%3D%22M6%2096H397m-7-5%207%205-7%205%22%2F%3E%3Cpath%20stroke%3D%22%23ffc49d%22%20stroke-width%3D%221%22%20opacity%3D%22.72%22%20d%3D%22M16%2096v5M26%2096v5M36%2096v5M46%2096v5M56%2096v12M66%2096v5M76%2096v5M86%2096v5M96%2096v5M106%2096v5M116%2096v5M126%2096v5M136%2096v5M146%2096v5M156%2096v12M166%2096v5M176%2096v5M186%2096v5M196%2096v5M206%2096v5M216%2096v5M226%2096v5M236%2096v5M246%2096v5M256%2096v12M266%2096v5M276%2096v5M286%2096v5M296%2096v5M306%2096v5M316%2096v5M326%2096v5M336%2096v5M346%2096v5M356%2096v12M366%2096v5%22%2F%3E%3Cg%20stroke%3D%22url(%23ar)%22%20stroke-width%3D%221.7%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M56%2096Q106%201%20156%2096Q256%20-50%20356%2096%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M156%2096Q206%202%20256%2096Q306%202%20356%2096%22%20stroke%3D%22%23ffdbb2%22%20fill%3D%22none%22%20opacity%3D%22.6%22%20stroke-dasharray%3D%223%204%22%2F%3E%3Cg%20fill%3D%22%23ffd9ad%22%20font-family%3D%22monospace%22%20font-size%3D%2213%22%20text-anchor%3D%22middle%22%3E%3Ctext%20x%3D%2256%22%20y%3D%22128%22%3E0%3C%2Ftext%3E%3Ctext%20x%3D%22156%22%20y%3D%22128%22%3E0.1%3C%2Ftext%3E%3Ctext%20x%3D%22256%22%20y%3D%22128%22%3E0.2%3C%2Ftext%3E%3Ctext%20x%3D%22356%22%20y%3D%22128%22%3E0.3%3C%2Ftext%3E%3C%2Fg%3E%3Ccircle%20cx%3D%22356%22%20cy%3D%2296%22%20r%3D%2254%22%20fill%3D%22url(%23h)%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffd6a3%22%3E%3Ccircle%20cx%3D%22356%22%20cy%3D%2296%22%20r%3D%2227%22%20opacity%3D%22.38%22%2F%3E%3Ccircle%20cx%3D%22356%22%20cy%3D%2296%22%20r%3D%2216%22%20opacity%3D%22.8%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23ffc098%22%3E%3Ccircle%20cx%3D%2256%22%20cy%3D%2296%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%22156%22%20cy%3D%2296%22%20r%3D%226%22%2F%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%2296%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%22356%22%20cy%3D%2296%22%20r%3D%227.5%22%20fill%3D%22%23fff3bc%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23ffe0ba%22%20font-size%3D%2213.5%22%20font-family%3D%22monospace%22%20text-anchor%3D%22middle%22%3E%3Ctext%20x%3D%22106%22%20y%3D%2237%22%3E%2B0.1%3C%2Ftext%3E%3Ctext%20x%3D%22256%22%20y%3D%2214%22%3E%2B0.2%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.python-numbers .callout[data-callout="py-hero"] a:first-child {
+  background: #ffcf96;
+  color: #451c29;
+}
+.python-numbers .callout[data-callout="py-hero"] a:first-child:hover {
+  background: #ffe3c5;
+}
+.python-numbers .callout[data-callout="py-path"] a.internal-link,
+.callout[data-callout="py-topic"][data-callout-metadata="numbers"] a {
+  --link-color: light-dark(#99452b, #ffba94);
+}
+.callout[data-callout="py-topic"][data-callout-metadata="numbers"] {
+  --callout-icon: lucide-calculator;
+  --callout-color: 207, 105, 62;
+}
+.python-strings .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-text-cursor-input;
+  --callout-color: 146, 244, 237;
+  background:
+    radial-gradient(ellipse at 84% 64%, #145974, transparent 57%),
+    linear-gradient(118deg, #171d40, #283967 68%, #204573);
+}
+.python-strings .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20410%20176%22%20width%3D%22410%22%20height%3D%22176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22grid%22%20width%3D%2216%22%20height%3D%2216%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%222%22%20cy%3D%222%22%20r%3D%221%22%20fill%3D%22%23b8d6ff%22%20opacity%3D%22.17%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23grid)%22%2F%3E%3Cg%20text-anchor%3D%22middle%22%20font-family%3D%22Menlo%2Cmonospace%22%20font-size%3D%2214%22%20fill%3D%22%23d0e4ff%22%3E%3Cg%20transform%3D%22translate(102%200)%22%3E%3Crect%20x%3D%22-21%22%20y%3D%2250%22%20width%3D%2242%22%20height%3D%2249%22%20rx%3D%228%22%20fill%3D%22%23bcc5ff%22%20fill-opacity%3D%22.09%22%20stroke%3D%22%239ec2fc%22%20stroke-opacity%3D%22.6%22%2F%3E%3Ctext%20y%3D%2282%22%20font-size%3D%2225%22%20font-weight%3D%22bold%22%20fill%3D%22%23e3f3ff%22%3EP%3C%2Ftext%3E%3Ctext%20y%3D%2239%22%3E0%3C%2Ftext%3E%3Ctext%20y%3D%22119%22%3E-6%3C%2Ftext%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(150%200)%22%3E%3Crect%20x%3D%22-21%22%20y%3D%2250%22%20width%3D%2242%22%20height%3D%2249%22%20rx%3D%228%22%20fill%3D%22%23bcc5ff%22%20fill-opacity%3D%22.09%22%20stroke%3D%22%239ec2fc%22%20stroke-opacity%3D%22.6%22%2F%3E%3Ctext%20y%3D%2282%22%20font-size%3D%2225%22%20font-weight%3D%22bold%22%20fill%3D%22%23e3f3ff%22%3Ey%3C%2Ftext%3E%3Ctext%20y%3D%2239%22%3E1%3C%2Ftext%3E%3Ctext%20y%3D%22119%22%3E-5%3C%2Ftext%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(198%200)%22%3E%3Crect%20x%3D%22-21%22%20y%3D%2250%22%20width%3D%2242%22%20height%3D%2249%22%20rx%3D%228%22%20fill%3D%22%2392f4ed%22%20fill-opacity%3D%22.9%22%20stroke%3D%22%23bdfff9%22%20stroke-opacity%3D%22.6%22%2F%3E%3Ctext%20y%3D%2282%22%20font-size%3D%2225%22%20font-weight%3D%22bold%22%20fill%3D%22%2312355b%22%3Et%3C%2Ftext%3E%3Ctext%20y%3D%2239%22%3E2%3C%2Ftext%3E%3Ctext%20y%3D%22119%22%3E-4%3C%2Ftext%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(246%200)%22%3E%3Crect%20x%3D%22-21%22%20y%3D%2250%22%20width%3D%2242%22%20height%3D%2249%22%20rx%3D%228%22%20fill%3D%22%2392f4ed%22%20fill-opacity%3D%22.9%22%20stroke%3D%22%23bdfff9%22%20stroke-opacity%3D%22.6%22%2F%3E%3Ctext%20y%3D%2282%22%20font-size%3D%2225%22%20font-weight%3D%22bold%22%20fill%3D%22%2312355b%22%3Eh%3C%2Ftext%3E%3Ctext%20y%3D%2239%22%3E3%3C%2Ftext%3E%3Ctext%20y%3D%22119%22%3E-3%3C%2Ftext%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(294%200)%22%3E%3Crect%20x%3D%22-21%22%20y%3D%2250%22%20width%3D%2242%22%20height%3D%2249%22%20rx%3D%228%22%20fill%3D%22%2392f4ed%22%20fill-opacity%3D%22.9%22%20stroke%3D%22%23bdfff9%22%20stroke-opacity%3D%22.6%22%2F%3E%3Ctext%20y%3D%2282%22%20font-size%3D%2225%22%20font-weight%3D%22bold%22%20fill%3D%22%2312355b%22%3Eo%3C%2Ftext%3E%3Ctext%20y%3D%2239%22%3E4%3C%2Ftext%3E%3Ctext%20y%3D%22119%22%3E-2%3C%2Ftext%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(342%200)%22%3E%3Crect%20x%3D%22-21%22%20y%3D%2250%22%20width%3D%2242%22%20height%3D%2249%22%20rx%3D%228%22%20fill%3D%22%23bcc5ff%22%20fill-opacity%3D%22.09%22%20stroke%3D%22%239ec2fc%22%20stroke-opacity%3D%22.6%22%2F%3E%3Ctext%20y%3D%2282%22%20font-size%3D%2225%22%20font-weight%3D%22bold%22%20fill%3D%22%23e3f3ff%22%3En%3C%2Ftext%3E%3Ctext%20y%3D%2239%22%3E5%3C%2Ftext%3E%3Ctext%20y%3D%22119%22%3E-1%3C%2Ftext%3E%3C%2Fg%3E%3Cpath%20d%3D%22M175%20120v9h142v-9%22%20stroke%3D%22%23ffe1a1%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22246%22%20y%3D%22152%22%20fill%3D%22%23ffe1a1%22%20font-size%3D%2216%22%20font-weight%3D%22bold%22%3E%5B2%3A5%5D%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.python-strings .callout[data-callout="py-hero"] a:first-child {
+  background: #92f4ed;
+  color: #142b51;
+}
+.python-strings .callout[data-callout="py-hero"] a:first-child:hover {
+  background: #c5fff8;
+}
+.python-strings .callout[data-callout="py-path"] a.internal-link,
+.callout[data-callout="py-topic"][data-callout-metadata="strings"] a {
+  --link-color: light-dark(#3653a2, #a4caff);
+}
+.callout[data-callout="py-topic"][data-callout-metadata="strings"] {
+  --callout-icon: lucide-text-cursor-input;
+  --callout-color: 80, 113, 199;
+}
+.python-sequences .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-list-ordered;
+  --callout-color: 141, 239, 201;
+  background:
+    radial-gradient(ellipse at 82% 58%, #1f6256, transparent 57%),
+    linear-gradient(116deg, #0e242b, #163936 65%, #124944);
+}
+.python-sequences .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20410%20176%22%20width%3D%22410%22%20height%3D%22176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22dots%22%20width%3D%2214%22%20height%3D%2214%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%221%22%20cy%3D%221%22%20r%3D%22.9%22%20fill%3D%22%23abf5d9%22%20opacity%3D%22.17%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23dots)%22%2F%3E%3Cg%20text-anchor%3D%22middle%22%20font-family%3D%22Menlo%2Cmonospace%22%20font-size%3D%2215.5%22%20fill%3D%22%23ffe1a6%22%3E%3Cg%20transform%3D%22translate(110%200)%22%3E%3Crect%20x%3D%22-22%22%20y%3D%2243%22%20width%3D%2244%22%20height%3D%2246%22%20rx%3D%2210%22%20fill%3D%22%23ffe1a6%22%20stroke%3D%22%23fff0c0%22%2F%3E%3Ctext%20y%3D%2274%22%20font-size%3D%2224%22%20font-weight%3D%22bold%22%20fill%3D%22%23133833%22%3E1%3C%2Ftext%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(166%200)%22%3E%3Crect%20x%3D%22-22%22%20y%3D%2243%22%20width%3D%2244%22%20height%3D%2246%22%20rx%3D%2210%22%20fill%3D%22%2389e9c5%22%20stroke%3D%22%23aceed7%22%2F%3E%3Ctext%20y%3D%2274%22%20font-size%3D%2224%22%20font-weight%3D%22bold%22%20fill%3D%22%23133833%22%3E2%3C%2Ftext%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(222%200)%22%3E%3Crect%20x%3D%22-22%22%20y%3D%2243%22%20width%3D%2244%22%20height%3D%2246%22%20rx%3D%2210%22%20fill%3D%22%2389e9c5%22%20stroke%3D%22%23aceed7%22%2F%3E%3Ctext%20y%3D%2274%22%20font-size%3D%2224%22%20font-weight%3D%22bold%22%20fill%3D%22%23133833%22%3E3%3C%2Ftext%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(278%200)%22%3E%3Crect%20x%3D%22-22%22%20y%3D%2243%22%20width%3D%2244%22%20height%3D%2246%22%20rx%3D%2210%22%20fill%3D%22%2389e9c5%22%20stroke%3D%22%23aceed7%22%2F%3E%3Ctext%20y%3D%2274%22%20font-size%3D%2224%22%20font-weight%3D%22bold%22%20fill%3D%22%23133833%22%3E4%3C%2Ftext%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(334%200)%22%3E%3Crect%20x%3D%22-22%22%20y%3D%2243%22%20width%3D%2244%22%20height%3D%2246%22%20rx%3D%2210%22%20fill%3D%22%23ffe1a6%22%20stroke%3D%22%23fff0c0%22%2F%3E%3Ctext%20y%3D%2274%22%20font-size%3D%2224%22%20font-weight%3D%22bold%22%20fill%3D%22%23133833%22%3E5%3C%2Ftext%3E%3C%2Fg%3E%3Cg%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%3E%3Cpath%20stroke%3D%22%23ffe1a6%22%20d%3D%22M110%2099v12m224%20-12v12%22%2F%3E%3Cpath%20stroke%3D%22%2389e9c5%22%20d%3D%22M144%2097v7h156v-7m-78%207v8%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%22110%22%20y%3D%22133%22%3Efirst%3C%2Ftext%3E%3Ctext%20x%3D%22222%22%20y%3D%22133%22%20fill%3D%22%2389e9c5%22%3E*middle%3C%2Ftext%3E%3Ctext%20x%3D%22334%22%20y%3D%22133%22%3Elast%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.python-sequences .callout[data-callout="py-hero"] a:first-child {
+  background: #ffe1a6;
+  color: #243429;
+}
+.python-sequences .callout[data-callout="py-hero"] a:first-child:hover {
+  background: #ffedc8;
+}
+.python-sequences .callout[data-callout="py-path"] a.internal-link,
+.callout[data-callout="py-topic"][data-callout-metadata="sequences"] a {
+  --link-color: light-dark(#20694f, #8de5b8);
+}
+.callout[data-callout="py-topic"][data-callout-metadata="sequences"] {
+  --callout-icon: lucide-list-ordered;
+  --callout-color: 45, 144, 90;
+}
+.python-mappings .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-braces;
+  --callout-color: 255, 213, 169;
+  background:
+    radial-gradient(ellipse at 76% 68%, #6a4379, transparent 55%),
+    linear-gradient(116deg, #211b3c, #382456 65%, #422751);
+}
+.python-mappings .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22410%22%20height%3D%22176%22%20viewBox%3D%220%200%20410%20176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22grid%22%20width%3D%2214%22%20height%3D%2214%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%222%22%20cy%3D%222%22%20r%3D%22.85%22%20fill%3D%22%23e9d9ff%22%20opacity%3D%22.24%22%2F%3E%3C%2Fpattern%3E%3CclipPath%20id%3D%22r%22%3E%3Ccircle%20cx%3D%22292%22%20cy%3D%2288%22%20r%3D%2268%22%2F%3E%3C%2FclipPath%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23grid)%22%2F%3E%3Cg%20stroke-width%3D%221.3%22%3E%3Ccircle%20cx%3D%22212%22%20cy%3D%2288%22%20r%3D%2268%22%20stroke%3D%22%23e4cbff%22%20fill%3D%22%23caa2ff%22%20fill-opacity%3D%22.18%22%2F%3E%3Ccircle%20cx%3D%22292%22%20cy%3D%2288%22%20r%3D%2268%22%20stroke%3D%22%23ffcf9b%22%20fill%3D%22%23ffab79%22%20fill-opacity%3D%22.18%22%2F%3E%3Ccircle%20cx%3D%22212%22%20cy%3D%2288%22%20r%3D%2268%22%20fill%3D%22%23ffe4bd%22%20opacity%3D%22.88%22%20clip-path%3D%22url(%23r)%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23f0dcff%22%3E%3Ccircle%20cx%3D%22179%22%20cy%3D%2263%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22191%22%20cy%3D%22112%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%22206%22%20cy%3D%2288%22%20r%3D%226%22%2F%3E%3Ccircle%20cx%3D%22212%22%20cy%3D%2220%22%20r%3D%223%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23ffc893%22%3E%3Ccircle%20cx%3D%22298%22%20cy%3D%2289%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%22322%22%20cy%3D%2261%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22328%22%20cy%3D%22112%22%20r%3D%226%22%2F%3E%3Ccircle%20cx%3D%22292%22%20cy%3D%22156%22%20r%3D%223%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23573579%22%3E%3Ccircle%20cx%3D%22252%22%20cy%3D%2270%22%20r%3D%225.5%22%2F%3E%3Ccircle%20cx%3D%22252%22%20cy%3D%22106%22%20r%3D%225.5%22%2F%3E%3C%2Fg%3E%3Cpath%20stroke%3D%22%23573579%22%20d%3D%22M252%2076v24%22%20stroke-dasharray%3D%222%203%22%2F%3E%3Cg%20stroke%3D%22%23f9e9ff%22%20stroke-width%3D%221.5%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20id%3D%22brace%22%20d%3D%22M128%2061c-18%200%200%2027-18%2027%2018%200%200%2027%2018%2027%22%2F%3E%3Cpath%20d%3D%22M376%2061c18%200%200%2027%2018%2027-18%200%200%2027-18%2027%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.python-mappings .callout[data-callout="py-hero"] a:first-child {
+  background: #ffdab2;
+  color: #392645;
+}
+.python-mappings .callout[data-callout="py-hero"] a:first-child:hover {
+  background: #ffead2;
+}
+.python-mappings .callout[data-callout="py-path"] a.internal-link,
+.callout[data-callout="py-topic"][data-callout-metadata="mappings"] a {
+  --link-color: light-dark(#663a97, #ddbaff);
+}
+.callout[data-callout="py-topic"][data-callout-metadata="mappings"] {
+  --callout-icon: lucide-braces;
+  --callout-color: 146, 93, 192;
+}
+.python-flow .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-workflow;
+  --callout-color: 255, 204, 150;
+  background:
+    radial-gradient(ellipse at 76% 60%, #7e453d, transparent 55%),
+    linear-gradient(116deg, #2b202f, #4f2933 65%, #602d35);
+}
+.python-flow .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22410%22%20height%3D%22176%22%20viewBox%3D%220%200%20410%20176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22dots%22%20width%3D%2214%22%20height%3D%2214%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%223%22%20cy%3D%223%22%20r%3D%22.9%22%20fill%3D%22%23ffe4ce%22%20opacity%3D%22.22%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23dots)%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffcd9b%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M86%2088H169M161%2082l9%206-9%206M241%2088h33Q289%2088%20289%2073V50Q289%2037%20302%2037h24M319%2032l8%205-8%205%22%2F%3E%3Cpath%20stroke%3D%22%2395e3d6%22%20d%3D%22M205%20116v12q0%2012%2012%2012h110M320%20135l8%205-8%205%22%2F%3E%3Cpath%20d%3D%22M124%2088V32q0-12%2012-12h200q14%200%2014%2014%22%20opacity%3D%22.55%22%20stroke-dasharray%3D%223%206%22%2F%3E%3Cpath%20d%3D%22M124%2067v17m-5-7%205%208%205-8%22%20opacity%3D%22.88%22%2F%3E%3Cpath%20fill%3D%22%23ffcd9b%22%20fill-opacity%3D%22.18%22%20d%3D%22M205%2058l35%2030-35%2030-35-30z%22%2F%3E%3Crect%20x%3D%22330%22%20y%3D%2224%22%20width%3D%2247%22%20height%3D%2226%22%20rx%3D%228%22%20fill%3D%22%23583334%22%2F%3E%3Crect%20x%3D%22330%22%20y%3D%22127%22%20width%3D%2247%22%20height%3D%2226%22%20rx%3D%2213%22%20stroke%3D%22%2395e3d6%22%20fill%3D%22%23234749%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2286%22%20cy%3D%2288%22%20r%3D%226%22%20fill%3D%22%23ffcc9a%22%2F%3E%3Ccircle%20cx%3D%22205%22%20cy%3D%2288%22%20r%3D%226%22%20fill%3D%22%23ffcd9b%22%2F%3E%3Cpath%20d%3D%22M346%2037h15%22%20stroke%3D%22%23ffc993%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22353%22%20cy%3D%22140%22%20r%3D%224%22%20fill%3D%22%2395e3d6%22%2F%3E%3C%2Fsvg%3E");
+}
+.python-flow .callout[data-callout="py-hero"] a:first-child {
+  background: #ffcf9f;
+  color: #46202a;
+}
+.python-flow .callout[data-callout="py-hero"] a:first-child:hover {
+  background: #ffe3c2;
+}
+.python-flow .callout[data-callout="py-path"] a.internal-link,
+.callout[data-callout="py-topic"][data-callout-metadata="flow"] a {
+  --link-color: light-dark(#9b3e22, #ffbc98);
+}
+.callout[data-callout="py-topic"][data-callout-metadata="flow"] {
+  --callout-icon: lucide-workflow;
+  --callout-color: 200, 92, 52;
+}
+.python-functions .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-square-function;
+  --callout-color: 159, 222, 255;
+  background:
+    radial-gradient(ellipse at 80% 62%, #205488, transparent 54%),
+    linear-gradient(116deg, #12233e, #1c3163 65%, #142d5b);
+}
+.python-functions .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22410%22%20height%3D%22176%22%20viewBox%3D%220%200%20410%20176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22grid%22%20width%3D%2215%22%20height%3D%2215%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20fill%3D%22%2394befa%22%20opacity%3D%22.27%22%20cx%3D%223%22%20cy%3D%223%22%20r%3D%22.85%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22tile%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%234a7cd3%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23274681%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23grid)%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%2385d9ff%22%20stroke-width%3D%221.6%22%3E%3Cpath%20d%3D%22M77%2042h43c41%200%2030%2034%2072%2034M77%20134h43c41%200%2030-34%2072-34M103%2088h89M265%2088h69%22%2F%3E%3Cpath%20d%3D%22m327%2082%207%206-7%206%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%2399e6ff%22%3E%3Ccircle%20cx%3D%2277%22%20cy%3D%2242%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22103%22%20cy%3D%2288%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%2277%22%20cy%3D%22134%22%20r%3D%225%22%2F%3E%3C%2Fg%3E%3Ccircle%20fill%3D%22none%22%20stroke%3D%22%239cdaff%22%20opacity%3D%22.34%22%20cx%3D%22230%22%20cy%3D%2288%22%20r%3D%2265%22%20stroke-dasharray%3D%223%205%22%2F%3E%3Crect%20x%3D%22182%22%20y%3D%2248%22%20width%3D%2296%22%20height%3D%2280%22%20rx%3D%2222%22%20fill%3D%22url(%23tile)%22%20stroke%3D%22%239fd3ff%22%20stroke-width%3D%221.3%22%2F%3E%3Ctext%20x%3D%22230%22%20y%3D%2297%22%20text-anchor%3D%22middle%22%20font-family%3D%22Menlo%2Cmonospace%22%20font-weight%3D%22600%22%20font-size%3D%2227%22%20fill%3D%22%23f0f8ff%22%3Ef(x)%3C%2Ftext%3E%3Ccircle%20cx%3D%22354%22%20cy%3D%2288%22%20r%3D%2220%22%20fill%3D%22%238dfade%22%20opacity%3D%22.2%22%2F%3E%3Ccircle%20cx%3D%22354%22%20cy%3D%2288%22%20r%3D%2210%22%20fill%3D%22%238dfade%22%2F%3E%3Ccircle%20cx%3D%22253%22%20cy%3D%2227%22%20r%3D%223.4%22%20fill%3D%22%23ffc376%22%2F%3E%3Ccircle%20cx%3D%22201%22%20cy%3D%22146%22%20r%3D%223.4%22%20fill%3D%22%238dfade%22%2F%3E%3C%2Fsvg%3E");
+}
+.python-functions .callout[data-callout="py-hero"] a:first-child {
+  background: #a5e4ff;
+  color: #162a4a;
+}
+.python-functions .callout[data-callout="py-hero"] a:first-child:hover {
+  background: #d3f1ff;
+}
+.python-functions .callout[data-callout="py-path"] a.internal-link,
+.callout[data-callout="py-topic"][data-callout-metadata="functions"] a {
+  --link-color: light-dark(#2458a0, #9fceff);
+}
+.callout[data-callout="py-topic"][data-callout-metadata="functions"] {
+  --callout-icon: lucide-square-function;
+  --callout-color: 64, 123, 204;
+}
+.python-exceptions .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-triangle-alert;
+  --callout-color: 255, 208, 156;
+  background:
+    radial-gradient(ellipse at 80% 60%, #813e4d, transparent 58%),
+    linear-gradient(115deg, #261e35, #4e263d 68%, #60283e);
+}
+.python-exceptions .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20410%20176%22%20width%3D%22410%22%20height%3D%22176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22dot%22%20width%3D%2214%22%20height%3D%2214%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%224%22%20cy%3D%224%22%20r%3D%22.9%22%20fill%3D%22%23ffdcbe%22%20opacity%3D%22.22%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23dot)%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffc399%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M80%2040H143Q155%2040%20155%2052V72Q155%2084%20167%2084H202M134%2084h-23M201%2084v32q0%2012%2012%2012h55%22%2F%3E%3Cpath%20d%3D%22M76%20128h100%22%20stroke-dasharray%3D%222%207%22%20opacity%3D%22.6%22%2F%3E%3Cpath%20d%3D%22M156%2040h115%22%20stroke-dasharray%3D%222%207%22%20opacity%3D%22.6%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23ffd09c%22%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2240%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22155%22%20cy%3D%2284%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22201%22%20cy%3D%2284%22%20r%3D%226%22%2F%3E%3Ccircle%20cx%3D%22236%22%20cy%3D%22128%22%20r%3D%224%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%22302%22%20cy%3D%2290%22%20r%3D%2264%22%20stroke%3D%22%23ffb99c%22%20stroke-opacity%3D%22.42%22%20fill%3D%22none%22%20stroke-dasharray%3D%223%205%22%2F%3E%3Cpath%20d%3D%22M293%2045Q302%2030%20311%2045L357%20121Q365%20136%20348%20136H256Q239%20136%20247%20121Z%22%20fill%3D%22%23783e49%22%20stroke%3D%22%23ffd0a7%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M302%2072v26%22%20stroke%3D%22%23ffe4bd%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22302%22%20cy%3D%22115%22%20r%3D%224.8%22%20fill%3D%22%23ffe4bd%22%2F%3E%3C%2Fsvg%3E");
+}
+.python-exceptions .callout[data-callout="py-hero"] a:first-child {
+  background: #ffd1a7;
+  color: #432137;
+}
+.python-exceptions .callout[data-callout="py-hero"] a:first-child:hover {
+  background: #ffe2c8;
+}
+.python-exceptions .callout[data-callout="py-path"] a.internal-link,
+.callout[data-callout="py-topic"][data-callout-metadata="exceptions"] a {
+  --link-color: light-dark(#a83646, #ffb29f);
+}
+.callout[data-callout="py-topic"][data-callout-metadata="exceptions"] {
+  --callout-icon: lucide-triangle-alert;
+  --callout-color: 202, 82, 88;
+}
+.python-modules .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-package-open;
+  --callout-color: 138, 236, 229;
+  background:
+    radial-gradient(ellipse at 76% 60%, #1d5573, transparent 56%),
+    linear-gradient(115deg, #0f1c35, #123349 68%, #143a4e);
+}
+.python-modules .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22410%22%20height%3D%22176%22%20viewBox%3D%220%200%20410%20176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22dots%22%20width%3D%2216%22%20height%3D%2216%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%223%22%20cy%3D%223%22%20r%3D%221%22%20fill%3D%22%23a3ecff%22%20opacity%3D%22.22%22%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%22face%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23abfff4%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2372d2e7%22%2F%3E%3C%2FlinearGradient%3E%3Cg%20id%3D%22box%22%20stroke-width%3D%221.6%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M-26-14%200-28%2026-14%200%200Z%22%20fill%3D%22url(%23face)%22%20stroke%3D%22%23bdfff5%22%2F%3E%3Cpath%20d%3D%22M-26-14V15L0%2030V0Z%22%20fill%3D%22%23187b9d%22%20stroke%3D%22%2375e5f4%22%2F%3E%3Cpath%20d%3D%22M26-14V15L0%2030V0Z%22%20fill%3D%22%23214f7b%22%20stroke%3D%22%2375e5f4%22%2F%3E%3Cpath%20d%3D%22M-13-21%2013-7V4%22%20stroke%3D%22%235688a2%22%20fill%3D%22none%22%2F%3E%3C%2Fg%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23dots)%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%2394f0ff%22%20stroke-width%3D%221.6%22%3E%3Cpath%20d%3D%22M44%2088H215M215%2088Q252%2088%20252%2051T288%2016H344M215%2088H344M215%2088Q252%2088%20252%20125T288%20160H344%22%20opacity%3D%22.36%22%20stroke-dasharray%3D%223%205%22%2F%3E%3Cpath%20d%3D%22M80%2050H100Q120%2050%20120%2069T145%2088H210Q255%2088%20255%2060T284%2032H329M120%20126V107Q120%2088%20145%2088M210%2088H329M210%2088Q255%2088%20255%20116T284%20144H329%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23ffcd84%22%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2250%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22126%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%22255%22%20cy%3D%2288%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22290%22%20cy%3D%2232%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%22290%22%20cy%3D%22144%22%20r%3D%223%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(179%2088)%22%3E%3Ccircle%20r%3D%2259%22%20fill%3D%22%23347f9d%22%20opacity%3D%22.25%22%2F%3E%3Ccircle%20r%3D%2249%22%20fill%3D%22none%22%20stroke%3D%22%236abdda%22%20opacity%3D%22.6%22%2F%3E%3Cuse%20href%3D%22%23box%22%20transform%3D%22scale(1.29)%22%2F%3E%3C%2Fg%3E%3Cuse%20href%3D%22%23box%22%20transform%3D%22translate(334%2032)%20scale(.68)%22%2F%3E%3Cuse%20href%3D%22%23box%22%20transform%3D%22translate(334%2088)%20scale(.68)%22%2F%3E%3Cuse%20href%3D%22%23box%22%20transform%3D%22translate(334%20144)%20scale(.68)%22%2F%3E%3C%2Fsvg%3E");
+}
+.python-modules .callout[data-callout="py-hero"] a:first-child {
+  background: #93ede4;
+  color: #102f45;
+}
+.python-modules .callout[data-callout="py-hero"] a:first-child:hover {
+  background: #bcf9ef;
+}
+.python-modules .callout[data-callout="py-path"] a.internal-link,
+.callout[data-callout="py-topic"][data-callout-metadata="modules"] a {
+  --link-color: light-dark(#116287, #87dced);
+}
+.callout[data-callout="py-topic"][data-callout-metadata="modules"] {
+  --callout-icon: lucide-package-open;
+  --callout-color: 31, 141, 175;
+}
+.python-files .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-folder-open;
+  --callout-color: 69, 161, 207;
+  background:
+    radial-gradient(ellipse at 78% 60%, #235b82, transparent 55%),
+    linear-gradient(110deg, #10223a, #123951);
+}
+.python-files .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22410%22%20height%3D%22176%22%20viewBox%3D%220%200%20410%20176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22dots%22%20width%3D%2216%22%20height%3D%2216%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%223%22%20cy%3D%223%22%20r%3D%221%22%20fill%3D%22%23a6e9ff%22%20opacity%3D%22.2%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23dots)%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23a6e9ff%22%20stroke-width%3D%221.6%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M115%2051h48l13%2015h65v67H115z%22%20fill%3D%22%2385deff%22%20fill-opacity%3D%22.12%22%2F%3E%3Cpath%20d%3D%22M115%2077h130l-10%2056H106z%22%20fill%3D%22%23174363%22%2F%3E%3Cpath%20d%3D%22M178%2090V39h76l15%2015v76h-91z%22%20fill%3D%22%23164164%22%2F%3E%3Cpath%20d%3D%22M254%2040v15h14M193%2064h53m-53%2012h27m-27%2012h34%22%2F%3E%3Cpath%20d%3D%22M244%2085h40m0%200V45h37m-37%2040h37m-37%200v40h37%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cg%20fill%3D%22%23ffd997%22%20stroke%3D%22none%22%3E%3Ccircle%20cx%3D%22325%22%20cy%3D%2245%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22325%22%20cy%3D%2285%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22325%22%20cy%3D%22125%22%20r%3D%225%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M230%2099h-6v9l-4%204%204%204v8h6m12-25h6v9l4%204-4%204v8h-6%22%20stroke-width%3D%223%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.python-files .callout[data-callout="py-hero"] a:first-child {
+  background: #a6e9ff;
+  color: #102238;
+}
+.callout[data-callout="py-topic"][data-callout-metadata="files"] {
+  --callout-icon: lucide-folder-open;
+  --callout-color: 69, 161, 207;
+}
+.python-tests .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-list-checks;
+  --callout-color: 56, 165, 141;
+  background:
+    radial-gradient(ellipse at 78% 60%, #20645f, transparent 55%),
+    linear-gradient(110deg, #10223a, #123c44);
+}
+.python-tests .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22410%22%20height%3D%22176%22%20viewBox%3D%220%200%20410%20176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22dots%22%20width%3D%2216%22%20height%3D%2216%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%223%22%20cy%3D%223%22%20r%3D%221%22%20fill%3D%22%2397ebd4%22%20opacity%3D%22.2%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23dots)%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%2397ebd4%22%20stroke-width%3D%221.6%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M90%2060h70v60h130M160%2060h130%22%20opacity%3D%22.7%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cg%20fill%3D%22%23154943%22%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%2260%22%20r%3D%2219%22%2F%3E%3Ccircle%20cx%3D%22229%22%20cy%3D%2260%22%20r%3D%2219%22%2F%3E%3Ccircle%20cx%3D%22328%22%20cy%3D%2260%22%20r%3D%2219%22%2F%3E%3Ccircle%20cx%3D%22229%22%20cy%3D%22120%22%20r%3D%2219%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22m120%2059%207%208%2013-15m79%207%207%208%2013-15m79%207%207%208%2013-15m-120%2067%207%208%2013-15%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22328%22%20cy%3D%22120%22%20r%3D%2219%22%20stroke%3D%22%23ffca88%22%2F%3E%3Cpath%20d%3D%22M319%20120h18%22%20stroke%3D%22%23ffca88%22%20stroke-width%3D%223%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.python-tests .callout[data-callout="py-hero"] a:first-child {
+  background: #97ebd4;
+  color: #102238;
+}
+.callout[data-callout="py-topic"][data-callout-metadata="tests"] {
+  --callout-icon: lucide-list-checks;
+  --callout-color: 56, 165, 141;
+}
+.python-apps .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-terminal;
+  --callout-color: 124, 142, 227;
+  background:
+    radial-gradient(ellipse at 78% 60%, #414883, transparent 55%),
+    linear-gradient(110deg, #10223a, #242f59);
+}
+.python-apps .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22410%22%20height%3D%22176%22%20viewBox%3D%220%200%20410%20176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22dots%22%20width%3D%2216%22%20height%3D%2216%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%223%22%20cy%3D%223%22%20r%3D%221%22%20fill%3D%22%23b7cfff%22%20opacity%3D%22.2%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23dots)%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23b7cfff%22%20stroke-width%3D%221.6%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%3Crect%20x%3D%22108%22%20y%3D%2233%22%20width%3D%22238%22%20height%3D%22118%22%20rx%3D%2214%22%20fill%3D%22%23152447%22%20fill-opacity%3D%22.6%22%2F%3E%3Cpath%20d%3D%22M108%2058h238M136%2082l12%2011-12%2011m22%200h28%22%20stroke-width%3D%223%22%2F%3E%3Cg%20fill%3D%22%239ccaff%22%3E%3Ccircle%20cx%3D%22126%22%20cy%3D%2246%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%2246%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%22154%22%20cy%3D%2246%22%20r%3D%223%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M233%2085h90m-90%2018h90m-90%2018h90%22%20opacity%3D%22.7%22%2F%3E%3Cg%20fill%3D%22%2392edd8%22%20stroke%3D%22%2318314c%22%3E%3Ccircle%20cx%3D%22271%22%20cy%3D%2285%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%22303%22%20cy%3D%22103%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%22253%22%20cy%3D%22121%22%20r%3D%227%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.python-apps .callout[data-callout="py-hero"] a:first-child {
+  background: #b7cfff;
+  color: #102238;
+}
+.callout[data-callout="py-topic"][data-callout-metadata="apps"] {
+  --callout-icon: lucide-terminal;
+  --callout-color: 124, 142, 227;
+}
+.python-objects .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-boxes;
+  --callout-color: 121, 150, 225;
+  background:
+    radial-gradient(ellipse at 78% 60%, #374a87, transparent 55%),
+    linear-gradient(110deg, #10223a, #212c50);
+}
+.python-objects .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22410%22%20height%3D%22176%22%20viewBox%3D%220%200%20410%20176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22dots%22%20width%3D%2216%22%20height%3D%2216%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%223%22%20cy%3D%223%22%20r%3D%221%22%20fill%3D%22%23adcfff%22%20opacity%3D%22.2%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23dots)%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23adcfff%22%20stroke-width%3D%221.6%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M226%2046l-76%2036%2076%2046%2076-46z%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cpath%20d%3D%22M226%2045v84%22%20opacity%3D%22.4%22%2F%3E%3Cg%20transform%3D%22translate(226%2037)%22%3E%3Cpath%20d%3D%22M0-20l21%2010v20l-21%2011-21-11v-20z%22%20fill%3D%22%23213352%22%2F%3E%3Cpath%20d%3D%22M0-20l21%2010L0%201l-21-11z%22%20fill%3D%22%2395bcf1%22%2F%3E%3Cpath%20d%3D%22M0%201v20l21-11v-20z%22%20fill%3D%22%234b6db8%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(150%2083)%22%3E%3Cpath%20d%3D%22M0-20l21%2010v20l-21%2011-21-11v-20z%22%20fill%3D%22%23213352%22%2F%3E%3Cpath%20d%3D%22M0-20l21%2010L0%201l-21-11z%22%20fill%3D%22%2395bcf1%22%2F%3E%3Cpath%20d%3D%22M0%201v20l21-11v-20z%22%20fill%3D%22%234b6db8%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(302%2083)%22%3E%3Cpath%20d%3D%22M0-20l21%2010v20l-21%2011-21-11v-20z%22%20fill%3D%22%23213352%22%2F%3E%3Cpath%20d%3D%22M0-20l21%2010L0%201l-21-11z%22%20fill%3D%22%2395bcf1%22%2F%3E%3Cpath%20d%3D%22M0%201v20l21-11v-20z%22%20fill%3D%22%234b6db8%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(226%20130)%22%3E%3Cpath%20d%3D%22M0-20l21%2010v20l-21%2011-21-11v-20z%22%20fill%3D%22%23213352%22%2F%3E%3Cpath%20d%3D%22M0-20l21%2010L0%201l-21-11z%22%20fill%3D%22%2386ffe1%22%2F%3E%3Cpath%20d%3D%22M0%201v20l21-11v-20z%22%20fill%3D%22%234b6db8%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.python-objects .callout[data-callout="py-hero"] a:first-child {
+  background: #adcfff;
+  color: #102238;
+}
+.callout[data-callout="py-topic"][data-callout-metadata="objects"] {
+  --callout-icon: lucide-boxes;
+  --callout-color: 121, 150, 225;
+}
+.python-iter .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-list-ordered;
+  --callout-color: 61, 169, 153;
+  background:
+    radial-gradient(ellipse at 78% 60%, #125d60, transparent 55%),
+    linear-gradient(110deg, #10223a, #063e45);
+}
+.python-iter .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22410%22%20height%3D%22176%22%20viewBox%3D%220%200%20410%20176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22dots%22%20width%3D%2216%22%20height%3D%2216%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%223%22%20cy%3D%223%22%20r%3D%221%22%20fill%3D%22%239fead8%22%20opacity%3D%22.2%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23dots)%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%239fead8%22%20stroke-width%3D%221.6%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M97%2087h259M347%2078l9%209-9%209%22%20stroke-dasharray%3D%224%204%22%2F%3E%3Cpath%20d%3D%22M140%2050V36h182v14M140%20124v14h182v-14%22%2F%3E%3Cg%20fill%3D%22%23124952%22%3E%3Crect%20x%3D%22119%22%20y%3D%2262%22%20width%3D%2236%22%20height%3D%2250%22%20rx%3D%227%22%2F%3E%3Ccircle%20cx%3D%22137%22%20cy%3D%2287%22%20r%3D%226%22%20fill%3D%22%2380e9d2%22%2F%3E%3Crect%20x%3D%22164%22%20y%3D%2262%22%20width%3D%2236%22%20height%3D%2250%22%20rx%3D%227%22%2F%3E%3Ccircle%20cx%3D%22182%22%20cy%3D%2287%22%20r%3D%226%22%20fill%3D%22%2380e9d2%22%2F%3E%3Crect%20x%3D%22209%22%20y%3D%2262%22%20width%3D%2236%22%20height%3D%2250%22%20rx%3D%227%22%2F%3E%3Ccircle%20cx%3D%22227%22%20cy%3D%2287%22%20r%3D%2211%22%20fill%3D%22%23ffd98a%22%2F%3E%3Crect%20x%3D%22254%22%20y%3D%2262%22%20width%3D%2236%22%20height%3D%2250%22%20rx%3D%227%22%2F%3E%3Ccircle%20cx%3D%22272%22%20cy%3D%2287%22%20r%3D%226%22%20fill%3D%22%2380e9d2%22%2F%3E%3Crect%20x%3D%22299%22%20y%3D%2262%22%20width%3D%2236%22%20height%3D%2250%22%20rx%3D%227%22%2F%3E%3Ccircle%20cx%3D%22317%22%20cy%3D%2287%22%20r%3D%226%22%20fill%3D%22%2380e9d2%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.python-iter .callout[data-callout="py-hero"] a:first-child {
+  background: #9fead8;
+  color: #102238;
+}
+.callout[data-callout="py-topic"][data-callout-metadata="iter"] {
+  --callout-icon: lucide-list-ordered;
+  --callout-color: 61, 169, 153;
+}
+.python-hints .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-braces;
+  --callout-color: 161, 113, 213;
+  background:
+    radial-gradient(ellipse at 78% 60%, #603e79, transparent 55%),
+    linear-gradient(110deg, #10223a, #332453);
+}
+.python-hints .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22410%22%20height%3D%22176%22%20viewBox%3D%220%200%20410%20176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22dots%22%20width%3D%2216%22%20height%3D%2216%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%223%22%20cy%3D%223%22%20r%3D%221%22%20fill%3D%22%23e3c7ff%22%20opacity%3D%22.2%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23dots)%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23e3c7ff%22%20stroke-width%3D%221.6%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M172%2034h-12q-16%200-16%2016v22q0%2016-18%2016%2018%200%2018%2016v22q0%2016%2016%2016h12m115-108h12q16%200%2016%2016v22q0%2016%2018%2016-18%200-18%2016v22q0%2016-16%2016h-12%22%20stroke-width%3D%224%22%2F%3E%3Cpath%20d%3D%22M200%2058h66m-66%2030h41m-41%2030h57%22%20stroke-width%3D%225%22%2F%3E%3Cg%20fill%3D%22%2384e7d0%22%20stroke%3D%22none%22%3E%3Ccircle%20cx%3D%22181%22%20cy%3D%2258%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22181%22%20cy%3D%2288%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%22181%22%20cy%3D%22118%22%20r%3D%225%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M256%2089l7%207%2016-19%22%20stroke%3D%22%2384e7d0%22%20stroke-width%3D%224%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.python-hints .callout[data-callout="py-hero"] a:first-child {
+  background: #e3c7ff;
+  color: #102238;
+}
+.callout[data-callout="py-topic"][data-callout-metadata="hints"] {
+  --callout-icon: lucide-braces;
+  --callout-color: 161, 113, 213;
+}
+.python-async .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-workflow;
+  --callout-color: 67, 168, 213;
+  background:
+    radial-gradient(ellipse at 78% 60%, #175f83, transparent 55%),
+    linear-gradient(110deg, #10223a, #123662);
+}
+.python-async .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22410%22%20height%3D%22176%22%20viewBox%3D%220%200%20410%20176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22dots%22%20width%3D%2216%22%20height%3D%2216%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%223%22%20cy%3D%223%22%20r%3D%221%22%20fill%3D%22%238ce8ff%22%20opacity%3D%22.2%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23dots)%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%238ce8ff%22%20stroke-width%3D%221.6%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M94%2088h36c34%200%2027-48%2061-48h81c31%200%2025%2048%2056%2048h37M128%2088h205m-203%200c34%200%2027%2048%2061%2048h81c31%200%2025-48%2056-48%22%20stroke-width%3D%222.6%22%2F%3E%3Ccircle%20cx%3D%22122%22%20cy%3D%2288%22%20r%3D%2210%22%20fill%3D%22%2386eff2%22%20stroke%3D%22%23156180%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22332%22%20cy%3D%2288%22%20r%3D%2210%22%20fill%3D%22%2386eff2%22%20stroke%3D%22%23156180%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22202%22%20cy%3D%2240%22%20r%3D%227%22%20fill%3D%22%23fbd187%22%20stroke%3D%22%23156180%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22260%22%20cy%3D%2288%22%20r%3D%227%22%20fill%3D%22%23fbd187%22%20stroke%3D%22%23156180%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22216%22%20cy%3D%22136%22%20r%3D%227%22%20fill%3D%22%23fbd187%22%20stroke%3D%22%23156180%22%20stroke-width%3D%223%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.python-async .callout[data-callout="py-hero"] a:first-child {
+  background: #8ce8ff;
+  color: #102238;
+}
+.callout[data-callout="py-topic"][data-callout-metadata="async"] {
+  --callout-icon: lucide-workflow;
+  --callout-color: 67, 168, 213;
+}
+.python-numpy .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-grid-3x3;
+  --callout-color: 69, 160, 212;
+  background:
+    radial-gradient(ellipse at 78% 60%, #13567f, transparent 55%),
+    linear-gradient(110deg, #10223a, #113257);
+}
+.python-numpy .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22410%22%20height%3D%22176%22%20viewBox%3D%220%200%20410%20176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22dots%22%20width%3D%2216%22%20height%3D%2216%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%223%22%20cy%3D%223%22%20r%3D%221%22%20fill%3D%22%238ce1ff%22%20opacity%3D%22.2%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23dots)%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%238ce1ff%22%20stroke-width%3D%221.6%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%3Cg%20transform%3D%22translate(130%2035)%20skewX(-14)%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2235%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%232c588b%22%20fill-opacity%3D%220.6%22%2F%3E%3Crect%20x%3D%2242%22%20y%3D%220%22%20width%3D%2235%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%232c588b%22%20fill-opacity%3D%220.6%22%2F%3E%3Crect%20x%3D%2284%22%20y%3D%220%22%20width%3D%2235%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%2392d9fd%22%20fill-opacity%3D%221%22%2F%3E%3Crect%20x%3D%22126%22%20y%3D%220%22%20width%3D%2235%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%232c588b%22%20fill-opacity%3D%220.6%22%2F%3E%3Crect%20x%3D%22168%22%20y%3D%220%22%20width%3D%2235%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%232c588b%22%20fill-opacity%3D%220.6%22%2F%3E%3Crect%20x%3D%220%22%20y%3D%2237%22%20width%3D%2235%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%2358e8cc%22%20fill-opacity%3D%221%22%2F%3E%3Crect%20x%3D%2242%22%20y%3D%2237%22%20width%3D%2235%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%2358e8cc%22%20fill-opacity%3D%221%22%2F%3E%3Crect%20x%3D%2284%22%20y%3D%2237%22%20width%3D%2235%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%2392d9fd%22%20fill-opacity%3D%221%22%2F%3E%3Crect%20x%3D%22126%22%20y%3D%2237%22%20width%3D%2235%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%2358e8cc%22%20fill-opacity%3D%221%22%2F%3E%3Crect%20x%3D%22168%22%20y%3D%2237%22%20width%3D%2235%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%2358e8cc%22%20fill-opacity%3D%221%22%2F%3E%3Crect%20x%3D%220%22%20y%3D%2274%22%20width%3D%2235%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%232c588b%22%20fill-opacity%3D%220.6%22%2F%3E%3Crect%20x%3D%2242%22%20y%3D%2274%22%20width%3D%2235%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%232c588b%22%20fill-opacity%3D%220.6%22%2F%3E%3Crect%20x%3D%2284%22%20y%3D%2274%22%20width%3D%2235%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%2392d9fd%22%20fill-opacity%3D%221%22%2F%3E%3Crect%20x%3D%22126%22%20y%3D%2274%22%20width%3D%2235%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%232c588b%22%20fill-opacity%3D%220.6%22%2F%3E%3Crect%20x%3D%22168%22%20y%3D%2274%22%20width%3D%2235%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%232c588b%22%20fill-opacity%3D%220.6%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.python-numpy .callout[data-callout="py-hero"] a:first-child {
+  background: #8ce1ff;
+  color: #102238;
+}
+.callout[data-callout="py-topic"][data-callout-metadata="numpy"] {
+  --callout-icon: lucide-grid-3x3;
+  --callout-color: 69, 160, 212;
+}
+.python-frames .callout[data-callout="py-hero"] {
+  --callout-icon: lucide-table-2;
+  --callout-color: 69, 180, 143;
+  background:
+    radial-gradient(ellipse at 78% 60%, #12615e, transparent 55%),
+    linear-gradient(110deg, #10223a, #173844);
+}
+.python-frames .callout[data-callout="py-hero"]::after {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22410%22%20height%3D%22176%22%20viewBox%3D%220%200%20410%20176%22%3E%3Cdefs%3E%3Cpattern%20id%3D%22dots%22%20width%3D%2216%22%20height%3D%2216%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Ccircle%20cx%3D%223%22%20cy%3D%223%22%20r%3D%221%22%20fill%3D%22%23a5efca%22%20opacity%3D%22.2%22%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22410%22%20height%3D%22176%22%20fill%3D%22url(%23dots)%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23a5efca%22%20stroke-width%3D%221.6%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%3Crect%20x%3D%22107%22%20y%3D%2238%22%20width%3D%22120%22%20height%3D%22100%22%20rx%3D%2210%22%20fill%3D%22%23163b48%22%2F%3E%3Cpath%20d%3D%22M108%2061h117M108%2086h117M108%20111h117M149%2039v98m37-98v98%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M114%2049h105%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M247%2088h24m-6-6l6%206-6%206%22%2F%3E%3Cpath%20d%3D%22M288%20130h71%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M297%20118V96m24%2022V75m24%2043V48%22%20stroke-width%3D%2211%22%2F%3E%3Cpath%20d%3D%22M291%2073l26-22%2026-19%22%20stroke%3D%22%23ffd68b%22%20stroke-width%3D%223%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+.python-frames .callout[data-callout="py-hero"] a:first-child {
+  background: #a5efca;
+  color: #102238;
+}
+.callout[data-callout="py-topic"][data-callout-metadata="frames"] {
+  --callout-icon: lucide-table-2;
+  --callout-color: 69, 180, 143;
+}
 .callout[data-callout="py-topic"] {
   --callout-icon: lucide-terminal;
   --callout-color: 31, 157, 137;

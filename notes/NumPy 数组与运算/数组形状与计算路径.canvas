@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"0000000000010000","type":"file","file":"NumPy 数组与运算/创建数组与取样点.md","subpath":"#先决定保留哪个端点","x":-905,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010001","type":"file","file":"NumPy 数组与运算/数组形状与元素类型.md","subpath":"#一维向量没有行列方向","x":-240,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010002","type":"file","file":"NumPy 数组与运算/数组类型转换与列表.md","subpath":"#先检查取值范围","x":425,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010003","type":"file","file":"NumPy 数组与运算/数组索引与条件筛选.md","subpath":"#配对取点和取子矩阵","x":-905,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010004","type":"file","file":"NumPy 数组与运算/重排形状与转置.md","subpath":"#观察第一行","x":-240,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010005","type":"file","file":"NumPy 数组与运算/逐元素运算与广播.md","subpath":"#从最右边对齐形状","x":425,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010006","type":"file","file":"NumPy 数组与运算/按轴汇总与排序.md","subpath":"#看哪条轴消失","x":-905,"y":449,"width":484,"height":305,"color":"6"},
+		{"id":"0000000000010007","type":"file","file":"NumPy 数组与运算/点积与矩阵乘法.md","subpath":"#右侧向量有几条轴","x":-240,"y":449,"width":484,"height":305,"color":"6"},
+		{"id":"0000000000010008","type":"file","file":"NumPy 数组与运算/向量长度与相似度.md","subpath":"#距离先相减，方向先点乘","x":425,"y":449,"width":484,"height":305,"color":"6"}
+	],
+	"edges":[
+		{"id":"0000000000010064","fromNode":"0000000000010000","fromSide":"right","toNode":"0000000000010001","toSide":"left","label":"确认轴长","color":"5"},
+		{"id":"0000000000010065","fromNode":"0000000000010001","fromSide":"right","toNode":"0000000000010002","toSide":"left","label":"检查类型","color":"5"},
+		{"id":"0000000000010066","fromNode":"0000000000010000","fromSide":"bottom","toNode":"0000000000010003","toSide":"top","label":"选一部分","color":"4"},
+		{"id":"0000000000010067","fromNode":"0000000000010001","fromSide":"bottom","toNode":"0000000000010004","toSide":"top","label":"调整形状","color":"4"},
+		{"id":"0000000000010068","fromNode":"0000000000010003","fromSide":"right","toNode":"0000000000010004","toSide":"left","label":"保留坐标","color":"4"},
+		{"id":"0000000000010069","fromNode":"0000000000010004","fromSide":"right","toNode":"0000000000010005","toSide":"left","label":"对齐形状","color":"4"},
+		{"id":"000000000001006a","fromNode":"0000000000010003","fromSide":"bottom","toNode":"0000000000010006","toSide":"top","label":"汇总所选项","color":"6"},
+		{"id":"000000000001006b","fromNode":"0000000000010004","fromSide":"bottom","toNode":"0000000000010007","toSide":"top","label":"增加列轴","color":"6"},
+		{"id":"000000000001006c","fromNode":"0000000000010007","fromSide":"right","toNode":"0000000000010008","toSide":"left","label":"计算相似度","color":"6"},
+		{"id":"000000000001006d","fromNode":"0000000000010005","fromSide":"bottom","toNode":"0000000000010008","toSide":"top","label":"先相减","color":"6"}
+	]
+}

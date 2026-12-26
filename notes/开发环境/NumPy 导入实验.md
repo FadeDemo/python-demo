@@ -66,6 +66,6 @@ cssclasses:
 > 在仓库根目录执行 `cat numpy_matrix_multiply_example.py`。
 > 在 VS Code 中按 `⌘ P` 输入同一文件名，也能跳到示例。
 
-[[激活虚拟环境#确认正在运行的解释器|回顾解释器与搜索路径]]
+[[激活虚拟环境#确认正在运行的解释器|回顾解释器与搜索路径]]　·　[[点积与矩阵乘法#右侧向量有几条轴|解释输出的括号层数]]
 
 [Python 文档 · 启动参数](https://docs.python.org/3.13/using/cmdline.html#cmdoption-S)

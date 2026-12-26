@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"0000000000010000","type":"file","file":"异步与线程/协程与事件循环.md","subpath":"#先创建，再执行","x":-905,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010001","type":"file","file":"异步与线程/可等待对象与回调.md","subpath":"#从函数名读到调用结果","x":-240,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010002","type":"file","file":"异步与线程/定时器与事件循环时间.md","subpath":"#排两个回调，只让一个触发","x":425,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010003","type":"file","file":"异步与线程/异步迭代与流式响应.md","subpath":"#在第一条数据前后各打印一次","x":-905,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010004","type":"file","file":"异步与线程/并发任务与结果顺序.md","subpath":"#两秒、三秒、一秒","x":-240,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010005","type":"file","file":"异步与线程/超时与取消请求.md","subpath":"#一次取消的三个时间点","x":425,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010006","type":"file","file":"异步与线程/异步上下文与提前关闭.md","subpath":"#在离开代码块之前完成清理","x":-905,"y":449,"width":484,"height":305,"color":"6"},
+		{"id":"0000000000010007","type":"file","file":"异步与线程/阻塞调用与工作线程.md","subpath":"#用两次短等待观察心跳","x":-240,"y":449,"width":484,"height":305,"color":"6"},
+		{"id":"0000000000010008","type":"file","file":"异步与线程/取消传播与 shield.md","subpath":"#对同一个等待做两次实验","x":425,"y":449,"width":484,"height":305,"color":"6"}
+	],
+	"edges":[
+		{"id":"0000000000010064","fromNode":"0000000000010000","fromSide":"right","toNode":"0000000000010001","toSide":"left","label":"交回结果","color":"5"},
+		{"id":"0000000000010065","fromNode":"0000000000010001","fromSide":"right","toNode":"0000000000010002","toSide":"left","label":"回调调度","color":"5"},
+		{"id":"0000000000010066","fromNode":"0000000000010000","fromSide":"bottom","toNode":"0000000000010003","toSide":"top","label":"逐项等待","color":"4"},
+		{"id":"0000000000010067","fromNode":"0000000000010001","fromSide":"bottom","toNode":"0000000000010004","toSide":"top","label":"一起等待","color":"4"},
+		{"id":"0000000000010068","fromNode":"0000000000010002","fromSide":"bottom","toNode":"0000000000010005","toSide":"top","label":"到期取消","color":"4"},
+		{"id":"0000000000010069","fromNode":"0000000000010003","fromSide":"bottom","toNode":"0000000000010006","toSide":"top","label":"提前退出","color":"6"},
+		{"id":"000000000001006a","fromNode":"0000000000010004","fromSide":"right","toNode":"0000000000010005","toSide":"left","label":"总时限","color":"4"},
+		{"id":"000000000001006b","fromNode":"0000000000010004","fromSide":"bottom","toNode":"0000000000010007","toSide":"top","label":"避开阻塞","color":"6"},
+		{"id":"000000000001006c","fromNode":"0000000000010005","fromSide":"bottom","toNode":"0000000000010008","toSide":"top","label":"取消传播","color":"6"}
+	]
+}

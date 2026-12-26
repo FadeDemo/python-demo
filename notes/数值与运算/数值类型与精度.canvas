@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"000000000000a301","type":"file","file":"数值与运算/布尔值与整数.md","subpath":"#为什么会通过","x":-841,"y":-570,"width":424,"height":284,"color":"4"},
+		{"id":"000000000000a300","type":"file","file":"数值与运算/数值类型与转换.md","subpath":"#从写法看类型","x":-260,"y":-548,"width":520,"height":240,"color":"4"},
+		{"id":"000000000000a302","type":"file","file":"数值与运算/算术运算.md","subpath":"#负数怎么取整","x":417,"y":-568,"width":424,"height":280,"color":"4"},
+		{"id":"000000000000a304","type":"file","file":"数值与运算/舍入与近似比较.md","subpath":"#先舍入再相加","x":-841,"y":-153,"width":424,"height":306,"color":"6"},
+		{"id":"000000000000a303","type":"file","file":"数值与运算/浮点数精度问题.md","subpath":"#相差多少","x":-268,"y":-174,"width":536,"height":348,"color":"2"},
+		{"id":"000000000000a305","type":"file","file":"数值与运算/求和与精度.md","subpath":"#十次相加","x":417,"y":-170,"width":424,"height":340,"color":"6"},
+		{"id":"000000000000a306","type":"file","file":"数值与运算/Decimal 十进制运算.md","subpath":"#七角加百分之五","x":-841,"y":279,"width":424,"height":322,"color":"5"},
+		{"id":"000000000000a308","type":"file","file":"数值与运算/数值与运算.md","subpath":"#该用哪种数","x":-260,"y":319,"width":520,"height":242,"color":"3"},
+		{"id":"000000000000a307","type":"file","file":"数值与运算/Fraction 分数运算.md","subpath":"#同样写着 0.1","x":417,"y":266,"width":424,"height":348,"color":"5"}
+	],
+	"edges":[
+		{"id":"000000000000b301","fromNode":"000000000000a300","fromSide":"left","toNode":"000000000000a301","toSide":"right","label":"判断类型","color":"4"},
+		{"id":"000000000000b302","fromNode":"000000000000a300","fromSide":"right","toNode":"000000000000a302","toSide":"left","label":"参与运算","color":"4"},
+		{"id":"000000000000b303","fromNode":"000000000000a300","fromSide":"bottom","toNode":"000000000000a303","toSide":"top","label":"选用 float","color":"2"},
+		{"id":"000000000000b304","fromNode":"000000000000a303","fromSide":"left","toNode":"000000000000a304","toSide":"right","label":"比较误差","color":"6"},
+		{"id":"000000000000b305","fromNode":"000000000000a303","fromSide":"right","toNode":"000000000000a305","toSide":"left","label":"连续相加","color":"6"},
+		{"id":"000000000000b306","fromNode":"000000000000a303","fromSide":"bottom","toNode":"000000000000a308","toSide":"top","label":"需要精确值","color":"3"},
+		{"id":"000000000000b307","fromNode":"000000000000a308","fromSide":"left","toNode":"000000000000a306","toSide":"right","label":"十进制","color":"5"},
+		{"id":"000000000000b308","fromNode":"000000000000a308","fromSide":"right","toNode":"000000000000a307","toSide":"left","label":"分数","color":"5"}
+	]
+}

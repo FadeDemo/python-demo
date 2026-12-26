@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="365" viewBox="0 0 860 365" role="img" aria-labelledby="title desc">
+  <title id="title">普通嵌套函数中的名字查找顺序</title>
+  <desc id="desc">按当前函数、外层函数、所属模块和内置名字的顺序查找。局部变量未赋值时不会继续向外查找。</desc>
+  <style>
+    text { font: 18px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #283b52; }
+    .code { font: 600 21px Menlo, Consolas, monospace; }
+    .strong { font-weight: 600; }
+    .cap { font-size: 17px; }
+    .white { fill: #fff; }
+    .soft { fill: #cbdcf1; }
+    .cyan { fill: #7bf0dc; }
+    .sand { fill: #ffcd92; }
+  </style>
+  <rect width="860" height="365" rx="19" fill="#f0f4f9"/>
+  <rect x="15" y="15" width="830" height="61" rx="13" fill="#192e50"/>
+  <text x="41" y="53" class="strong white">在嵌套函数中读取名字</text>
+  <text x="816" y="53" text-anchor="end" class="soft">找到对应的绑定就停下</text>
+  <g transform="translate(116 0)">
+    <rect x="-88" y="96" width="176" height="137" rx="14" fill="#fff"/>
+    <rect x="-88" y="96" width="176" height="48" rx="14" fill="#dceaff"/>
+    <path d="M-88 124h176v20h-176Z" fill="#dceaff"/>
+    <text x="0" y="128" text-anchor="middle" class="code" style="fill:#1c548c; font-size:20px">Local</text>
+    <text x="0" y="178" text-anchor="middle" class="strong" style="font-size:21px">当前函数</text>
+    <text x="0" y="209" text-anchor="middle" class="cap">形参、局部变量</text>
+    <path d="M95 164h19m-6 -6 6 6 -6 6" stroke="#597498" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  </g>
+  <g transform="translate(325 0)">
+    <rect x="-88" y="96" width="176" height="137" rx="14" fill="#fff"/>
+    <rect x="-88" y="96" width="176" height="48" rx="14" fill="#d1f1ea"/>
+    <path d="M-88 124h176v20h-176Z" fill="#d1f1ea"/>
+    <text x="0" y="128" text-anchor="middle" class="code" style="fill:#12675c; font-size:20px">Enclosing</text>
+    <text x="0" y="178" text-anchor="middle" class="strong" style="font-size:21px">外层函数</text>
+    <text x="0" y="209" text-anchor="middle" class="cap">由近到远逐层找</text>
+    <path d="M95 164h19m-6 -6 6 6 -6 6" stroke="#597498" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  </g>
+  <g transform="translate(534 0)">
+    <rect x="-88" y="96" width="176" height="137" rx="14" fill="#fff"/>
+    <rect x="-88" y="96" width="176" height="48" rx="14" fill="#ecdefb"/>
+    <path d="M-88 124h176v20h-176Z" fill="#ecdefb"/>
+    <text x="0" y="128" text-anchor="middle" class="code" style="fill:#774497; font-size:20px">Global</text>
+    <text x="0" y="178" text-anchor="middle" class="strong" style="font-size:21px">所属模块</text>
+    <text x="0" y="209" text-anchor="middle" class="cap">定义函数的模块</text>
+    <path d="M95 164h19m-6 -6 6 6 -6 6" stroke="#597498" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  </g>
+  <g transform="translate(743 0)">
+    <rect x="-88" y="96" width="176" height="137" rx="14" fill="#fff"/>
+    <rect x="-88" y="96" width="176" height="48" rx="14" fill="#ffe8c9"/>
+    <path d="M-88 124h176v20h-176Z" fill="#ffe8c9"/>
+    <text x="0" y="128" text-anchor="middle" class="code" style="fill:#975009; font-size:20px">Builtins</text>
+    <text x="0" y="178" text-anchor="middle" class="strong" style="font-size:21px">内置名字</text>
+    <text x="0" y="209" text-anchor="middle" class="cap">例如 len 和 print</text>
+  </g>
+  <rect x="28" y="253" width="804" height="91" rx="13" fill="#e1eaf4"/>
+  <text x="48" y="289">已确定是局部变量，但读取时还没有值</text>
+  <text x="48" y="324">四层都没有这个名字</text>
+  <path d="M469 282h40m-6 -6 6 6 -6 6M469 317h40m-6 -6 6 6 -6 6" stroke="#597498" stroke-width="2.5" fill="none"/>
+  <text x="543" y="290" class="code" style="fill:#963e25">UnboundLocalError</text>
+  <text x="543" y="325" class="code" style="fill:#963e25">NameError</text>
+</svg>

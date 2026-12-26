@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"0000000000010000","type":"file","file":"脚本与应用配置/命令行参数解析.md","subpath":"#从字符串到有名字的参数","x":-905,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010001","type":"file","file":"脚本与应用配置/环境变量与 dotenv.md","subpath":"#只在内存里比较优先级","x":-240,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010002","type":"file","file":"脚本与应用配置/Pydantic 模型校验.md","subpath":"#默认转换和严格校验","x":425,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010003","type":"file","file":"脚本与应用配置/标准库网络接口.md","subpath":"#按行读取字节","x":-905,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010004","type":"file","file":"脚本与应用配置/HTTPX 请求与超时.md","subpath":"#等不到的是哪一步","x":-240,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010005","type":"file","file":"脚本与应用配置/日志记录与异常现场.md","subpath":"#先留出能复现错误的信息","x":425,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010006","type":"file","file":"自动化测试/测试替身与 patch.md","subpath":"#先把客户端当作参数传进来","x":-905,"y":449,"width":484,"height":305,"color":"6"},
+		{"id":"0000000000010007","type":"file","file":"自动化测试/验证异常与日志.md","subpath":"#再检查能不能追到这次请求","x":-240,"y":449,"width":484,"height":305,"color":"6"},
+		{"id":"0000000000010008","type":"file","file":"脚本与应用配置/日志路由与过滤.md","subpath":"#一条记录可以走两条路","x":425,"y":449,"width":484,"height":305,"color":"6"}
+	],
+	"edges":[
+		{"id":"0000000000010064","fromNode":"0000000000010000","fromSide":"right","toNode":"0000000000010001","toSide":"left","label":"环境参数","color":"5"},
+		{"id":"0000000000010065","fromNode":"0000000000010001","fromSide":"right","toNode":"0000000000010002","toSide":"left","label":"检查字段","color":"5"},
+		{"id":"0000000000010066","fromNode":"0000000000010001","fromSide":"bottom","toNode":"0000000000010004","toSide":"top","label":"配置客户端","color":"4"},
+		{"id":"0000000000010067","fromNode":"0000000000010003","fromSide":"right","toNode":"0000000000010004","toSide":"left","label":"选择接口","color":"4"},
+		{"id":"0000000000010068","fromNode":"0000000000010004","fromSide":"right","toNode":"0000000000010005","toSide":"left","label":"记录失败","color":"4"},
+		{"id":"0000000000010069","fromNode":"0000000000010005","fromSide":"bottom","toNode":"0000000000010008","toSide":"top","label":"选择去向","color":"6"},
+		{"id":"000000000001006a","fromNode":"0000000000010008","fromSide":"left","toNode":"0000000000010007","toSide":"right","label":"核对事件","color":"6"},
+		{"id":"000000000001006b","fromNode":"0000000000010006","fromSide":"right","toNode":"0000000000010007","toSide":"left","label":"隔离依赖","color":"6"},
+		{"id":"000000000001006c","fromNode":"0000000000010002","fromSide":"bottom","toNode":"0000000000010005","toSide":"top","label":"定位字段","color":"4"}
+	]
+}

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="514" viewBox="0 0 860 514" role="img" aria-labelledby="title desc">
+  <title id="title">分数循环的三条路径</title>
+  <desc id="desc">从 45 继续取下一项，记录 78 后再次继续，遇到 92 则提前退出。只有取完所有分数才执行 else。</desc>
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 19px; text-anchor: middle; font-weight: 550; fill: #283b50 }
+      .code { font-family: Menlo, Consolas, monospace; font-size: 19px; font-weight: 600 }
+      .note { font-size: 17px; fill: #576d80 }
+      .tag { font-size: 17px; font-weight: 650; fill: #0b746d }
+      .warm { fill: #a43c28 }
+      .node { fill: #fff; stroke: #aab8c8; stroke-width: 1.8 }
+      .pick { fill: #e4f5f1; stroke: #44a296; stroke-width: 1.8 }
+      .stop { fill: #fff0e8; stroke: #e2916b; stroke-width: 1.8 }
+      .flow, .exit, .branch { fill: none; stroke-width: 2.6; stroke-linejoin: round; stroke-linecap: round }
+      .flow { stroke: #107d76; marker-end: url(#green) }
+      .exit { stroke: #c75534; marker-end: url(#red) }
+      .branch { stroke: #7b8fa3; marker-end: url(#gray) }
+    </style>
+    <marker id="green" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path fill="#107d76" d="M0 0L8 4 0 8 2 4Z"/>
+    </marker>
+    <marker id="red" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path fill="#c75534" d="M0 0L8 4 0 8 2 4Z"/>
+    </marker>
+    <marker id="gray" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path fill="#7b8fa3" d="M0 0L8 4 0 8 2 4Z"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="858" height="512" rx="22" fill="#f6f8fb" stroke="#dce5ed"/>
+  <text class="note" x="430" y="35">输入顺序　45　·　78　·　92　·　55　·　88　·　60</text>
+  <path class="node" d="M338 54L492 100 338 146 184 100Z"/>
+  <text x="338" y="107">还有分数吗？</text>
+  <path class="flow" d="M494 100H589"/>
+  <text class="tag" x="542" y="88">取完了</text>
+  <rect class="pick" x="594" y="65" width="232" height="70" rx="15"/>
+  <text class="code" x="710" y="95">else</text>
+  <text class="tag" x="710" y="120">返回「已看完」</text>
+  <path class="branch" d="M338 148V183"/>
+  <text class="note" x="417" y="171">取到一项</text>
+  <path class="node" d="M338 187L483 230 338 273 193 230Z"/>
+  <text class="code" x="338" y="237">score &lt; 60</text>
+  <path class="flow" d="M191 230H54V100H180"/>
+  <text class="tag" x="122" y="218">是 · 45</text>
+  <text class="code" x="123" y="256">continue</text>
+  <path class="branch" d="M338 275V311"/>
+  <text class="note" x="361" y="299">否</text>
+  <path class="node" d="M338 315L483 358 338 401 193 358Z"/>
+  <text class="code" x="338" y="365">score &gt;= 90</text>
+  <path class="exit" d="M485 358H589"/>
+  <text class="tag warm" x="537" y="346">是 · 92</text>
+  <rect class="stop" x="594" y="323" width="232" height="70" rx="15"/>
+  <text class="code warm" x="710" y="353">break</text>
+  <text class="tag warm" x="710" y="378">跳过 else，提前停止</text>
+  <path class="branch" d="M338 403V437"/>
+  <text class="note" x="389" y="426">否 · 78</text>
+  <rect class="pick" x="192" y="441" width="292" height="50" rx="13"/>
+  <text class="code" x="338" y="473">seen.append(score)</text>
+  <path class="flow" d="M190 466H54V234"/>
+  <circle cx="54" cy="230" r="4.5" fill="#107d76"/>
+  <text class="tag" x="113" y="451">继续取</text>
+  <text class="note" x="710" y="465">本次只记录了 78</text>
+</svg>

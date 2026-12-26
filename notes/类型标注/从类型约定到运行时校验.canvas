@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"0000000000010000","type":"file","file":"类型标注/变量注解与联合类型.md","subpath":"#值来自等号右边","x":-905,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010001","type":"file","file":"类型标注/类型别名与可变长参数.md","subpath":"#方括号里描述什么","x":-240,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010002","type":"file","file":"类型标注/类型导入与发布.md","subpath":"#类型检查时才导入","x":425,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010003","type":"file","file":"类型标注/字面量与字符串枚举.md","subpath":"#保留普通字符串","x":-905,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010004","type":"file","file":"类型标注/字典字段与可选键.md","subpath":"#把键名和对应值写在一起","x":-240,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010005","type":"file","file":"类型标注/Any 与类型收窄.md","subpath":"#用 is 检查有没有变","x":425,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010006","type":"file","file":"类与对象/数据类字段与默认值.md","subpath":"#必填字段放哪里","x":-905,"y":449,"width":484,"height":305,"color":"6"},
+		{"id":"0000000000010007","type":"file","file":"类型标注/注解元数据与校验.md","subpath":"#先找出元数据","x":-240,"y":449,"width":484,"height":305,"color":"6"},
+		{"id":"0000000000010008","type":"file","file":"脚本与应用配置/Pydantic 模型校验.md","subpath":"#默认转换和严格校验","x":425,"y":449,"width":484,"height":305,"color":"6"}
+	],
+	"edges":[
+		{"id":"0000000000010064","fromNode":"0000000000010000","fromSide":"right","toNode":"0000000000010001","toSide":"left","label":"命名类型","color":"5"},
+		{"id":"0000000000010065","fromNode":"0000000000010001","fromSide":"right","toNode":"0000000000010002","toSide":"left","label":"跨模块使用","color":"5"},
+		{"id":"0000000000010066","fromNode":"0000000000010000","fromSide":"bottom","toNode":"0000000000010003","toSide":"top","label":"限定值","color":"4"},
+		{"id":"0000000000010067","fromNode":"0000000000010003","fromSide":"right","toNode":"0000000000010004","toSide":"left","label":"声明角色键","color":"4"},
+		{"id":"0000000000010068","fromNode":"0000000000010005","fromSide":"left","toNode":"0000000000010004","toSide":"right","label":"检查后使用","color":"4"},
+		{"id":"0000000000010069","fromNode":"0000000000010003","fromSide":"bottom","toNode":"0000000000010006","toSide":"top","label":"设置默认值","color":"6"},
+		{"id":"000000000001006a","fromNode":"0000000000010004","fromSide":"bottom","toNode":"0000000000010007","toSide":"top","label":"附加约束","color":"6"},
+		{"id":"000000000001006b","fromNode":"0000000000010007","fromSide":"right","toNode":"0000000000010008","toSide":"left","label":"执行检查","color":"6"},
+		{"id":"000000000001006c","fromNode":"0000000000010005","fromSide":"bottom","toNode":"0000000000010008","toSide":"top","label":"实际验证","color":"6"}
+	]
+}

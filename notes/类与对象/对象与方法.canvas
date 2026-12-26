@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"0000000000010000","type":"file","file":"类与对象/类体与名称查找.md","subpath":"#点号前后的名字","x":-905,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010001","type":"file","file":"类与对象/类、实例与绑定方法.md","subpath":"#在仓库里观察绑定","x":-240,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010002","type":"file","file":"类与对象/实例方法、类方法与静态方法.md","subpath":"#看调用时自动传入谁","x":425,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010003","type":"file","file":"类与对象/实例属性与类属性.md","subpath":"#两个实例共享一份列表","x":-905,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010004","type":"file","file":"类与对象/继承与方法解析顺序.md","subpath":"#从实例的类开始读","x":-240,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010005","type":"file","file":"类与对象/抽象基类与协议.md","subpath":"#调用方实际用到了什么","x":425,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010006","type":"file","file":"类与对象/数据类字段与默认值.md","subpath":"#先给两份文档各加一个标签","x":-905,"y":449,"width":484,"height":305,"color":"6"},
+		{"id":"0000000000010007","type":"file","file":"类与对象/数据类的比较与替换.md","subpath":"#禁止赋值后仍能追加","x":-240,"y":449,"width":484,"height":305,"color":"6"},
+		{"id":"0000000000010008","type":"file","file":"类与对象/弱引用与垃圾回收.md","subpath":"#先删除最后一个强引用","x":425,"y":449,"width":484,"height":305,"color":"6"}
+	],
+	"edges":[
+		{"id":"0000000000010064","fromNode":"0000000000010000","fromSide":"right","toNode":"0000000000010001","toSide":"left","label":"取出方法","color":"5"},
+		{"id":"0000000000010065","fromNode":"0000000000010001","fromSide":"right","toNode":"0000000000010002","toSide":"left","label":"自动传参","color":"5"},
+		{"id":"0000000000010066","fromNode":"0000000000010000","fromSide":"bottom","toNode":"0000000000010003","toSide":"top","label":"查找属性","color":"4"},
+		{"id":"0000000000010067","fromNode":"0000000000010001","fromSide":"bottom","toNode":"0000000000010004","toSide":"top","label":"沿继承链找","color":"4"},
+		{"id":"0000000000010068","fromNode":"0000000000010004","fromSide":"right","toNode":"0000000000010005","toSide":"left","label":"约定接口","color":"4"},
+		{"id":"0000000000010069","fromNode":"0000000000010002","fromSide":"bottom","toNode":"0000000000010005","toSide":"top","label":"检查签名","color":"4"},
+		{"id":"000000000001006a","fromNode":"0000000000010003","fromSide":"bottom","toNode":"0000000000010006","toSide":"top","label":"独立默认值","color":"6"},
+		{"id":"000000000001006b","fromNode":"0000000000010006","fromSide":"right","toNode":"0000000000010007","toSide":"left","label":"更新记录","color":"6"},
+		{"id":"000000000001006c","fromNode":"0000000000010007","fromSide":"right","toNode":"0000000000010008","toSide":"left","label":"追踪引用","color":"6"}
+	]
+}

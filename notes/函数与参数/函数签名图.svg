@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="356" viewBox="0 0 860 356" role="img" aria-labelledby="title desc">
+  <title id="title">一条签名中的五类形参</title>
+  <desc id="desc">a 只能按位置传。b 可按位置或名字传。3 和 4 进入 args，c 接收 5，mode 进入 kwargs。</desc>
+  <style>
+    text { font: 18px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #283b52; }
+    .code { font: 600 21px Menlo, Consolas, monospace; }
+    .strong { font-weight: 600; }
+    .cap { font-size: 17px; }
+    .white { fill: #fff; }
+    .soft { fill: #cbdcf1; }
+    .cyan { fill: #7bf0dc; }
+    .sand { fill: #ffcd92; }
+  </style>
+  <rect width="860" height="356" rx="19" fill="#f0f4f9"/>
+  <rect x="15" y="15" width="830" height="66" rx="13" fill="#192e50"/>
+  <text x="430" y="56" text-anchor="middle" class="code white">def func(a, <tspan class="sand">/</tspan>, b, <tspan class="cyan">*args</tspan>, c, <tspan class="cyan">**kwargs</tspan>):</text>
+  <g text-anchor="middle">
+    <g transform="translate(91 0)">
+      <rect x="-76" y="100" width="152" height="81" rx="12" fill="#dceaff"/>
+      <text y="132" class="code" style="fill:#114eb0">a</text>
+      <text y="163" class="strong">仅限位置</text>
+      <path d="M0 188v20m-6 -6 6 6 6 -6" stroke="#114eb0" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <rect x="-76" y="218" width="152" height="49" rx="10" fill="#fff"/>
+      <text y="249" class="code" style="fill:#114eb0">1</text>
+    </g>
+    <g transform="translate(257 0)">
+      <rect x="-76" y="100" width="152" height="81" rx="12" fill="#d1f1ea"/>
+      <text y="132" class="code" style="fill:#12675c">b</text>
+      <text y="163" class="strong">位置或关键字</text>
+      <path d="M0 188v20m-6 -6 6 6 6 -6" stroke="#12675c" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <rect x="-76" y="218" width="152" height="49" rx="10" fill="#fff"/>
+      <text y="249" class="code" style="fill:#12675c">2</text>
+    </g>
+    <g transform="translate(423 0)">
+      <rect x="-76" y="100" width="152" height="81" rx="12" fill="#ecdefb"/>
+      <text y="132" class="code" style="fill:#78419d">*args</text>
+      <text y="163" class="strong">其余位置实参</text>
+      <path d="M0 188v20m-6 -6 6 6 6 -6" stroke="#78419d" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <rect x="-76" y="218" width="152" height="49" rx="10" fill="#fff"/>
+      <text y="249" class="code" style="fill:#78419d">(3, 4)</text>
+    </g>
+    <g transform="translate(589 0)">
+      <rect x="-76" y="100" width="152" height="81" rx="12" fill="#ffe8c9"/>
+      <text y="132" class="code" style="fill:#965007">c</text>
+      <text y="163" class="strong">仅限关键字</text>
+      <path d="M0 188v20m-6 -6 6 6 6 -6" stroke="#965007" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <rect x="-76" y="218" width="152" height="49" rx="10" fill="#fff"/>
+      <text y="249" class="code" style="fill:#965007">5</text>
+    </g>
+    <g transform="translate(755 0)">
+      <rect x="-76" y="100" width="152" height="81" rx="12" fill="#f5deed"/>
+      <text y="132" class="code" style="fill:#77386f">**kwargs</text>
+      <text y="163" class="strong">其余关键字</text>
+      <path d="M0 188v20m-6 -6 6 6 6 -6" stroke="#77386f" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <rect x="-76" y="218" width="152" height="49" rx="10" fill="#fff"/>
+      <text y="249" class="code" style="fill:#77386f; font-size:16px">{"mode":"fast"}</text>
+    </g>
+  </g>
+  <path d="M36 286H824" stroke="#c8d5e5"/>
+  <text x="45" y="327" class="strong">这次调用</text>
+  <text x="180" y="328" class="code">func(1, 2, 3, 4, c=5, mode="fast")</text>
+</svg>

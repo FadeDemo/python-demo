@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" role="img" aria-labelledby="title desc">
+  <title id="title">try 语句的执行路径</title>
+  <desc id="desc">try 正常走到末尾时执行 else。出现异常时执行第一个匹配的 except。三条路径经过 finally 后，若仍有未处理的异常则继续向外传播。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <style>
+    text { font: 16px "PingFang SC", "Microsoft YaHei", sans-serif; fill: #3b2234; }
+    .code { font: 600 16px Menlo, Consolas, monospace; }
+    .tag { font-size: 14px; font-weight: 600; }
+    .white { fill: #fff; }
+    .ok { stroke: #2f7d62; stroke-width: 2.4; fill: none; marker-end: url(#arrow); }
+    .bad { stroke: #a83646; stroke-width: 2.4; fill: none; marker-end: url(#arrow); }
+    .miss { stroke: #a83646; stroke-width: 2.4; fill: none; stroke-dasharray: 7 6; marker-end: url(#arrow); }
+    .gray { stroke: #8f7380; stroke-width: 2.4; fill: none; marker-end: url(#arrow); }
+  </style>
+  <rect width="860" height="470" rx="19" fill="#fbf3f1"/>
+  <g text-anchor="middle">
+    <rect x="330" y="20" width="200" height="48" rx="12" fill="#3b2234"/>
+    <text x="430" y="50" class="code white">try 子句</text>
+    <rect x="60" y="128" width="200" height="48" rx="12" fill="#d9efe6"/>
+    <text x="160" y="158" class="code" style="fill:#205c47">else 子句</text>
+    <rect x="560" y="110" width="240" height="48" rx="12" fill="#f3c9c0"/>
+    <text x="680" y="140">从上到下找 <tspan class="code">except</tspan></text>
+    <rect x="560" y="200" width="240" height="48" rx="12" fill="#a83646"/>
+    <text x="680" y="230" class="white">执行第一个匹配的 <tspan class="code white">except</tspan></text>
+    <rect x="260" y="288" width="340" height="50" rx="12" fill="#ffd1a7"/>
+    <text x="430" y="319"><tspan class="code">finally</tspan> 执行清理操作</text>
+    <rect x="30" y="408" width="330" height="42" rx="10" fill="#fff" stroke="#2f7d62" stroke-width="2"/>
+    <text x="195" y="435">接着执行 try 语句后面的代码</text>
+    <rect x="500" y="408" width="330" height="42" rx="10" fill="#fff" stroke="#a83646" stroke-width="2" stroke-dasharray="7 6"/>
+    <text x="665" y="435">异常继续传向外层</text>
+  </g>
+  <path class="ok" d="M330 44H160V124"/>
+  <text x="178" y="36" class="tag" style="fill:#2f7d62">正常走到末尾</text>
+  <path class="bad" d="M530 44H680V106"/>
+  <text x="560" y="36" class="tag" style="fill:#a83646">出现异常</text>
+  <path class="bad" d="M680 158V196"/>
+  <text x="690" y="183" class="tag" style="fill:#a83646">找到</text>
+  <path class="miss" d="M800 134H836V313H604"/>
+  <text x="828" y="284" text-anchor="end" class="tag" style="fill:#a83646">都不匹配</text>
+  <path class="gray" d="M680 248V268H510V284"/>
+  <path class="gray" d="M160 176V268H350V284"/>
+  <path class="ok" d="M360 338V386H195V404"/>
+  <text x="206" y="373" class="tag" style="fill:#2f7d62">无异常或已处理</text>
+  <path class="miss" d="M500 338V386H665V404"/>
+  <text x="561" y="373" class="tag" style="fill:#a83646">仍未处理</text>
+</svg>

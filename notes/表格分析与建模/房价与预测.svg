@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="房价与预测。面积一到二，实际房价三百和五百，预测二百和三百。" width="750" height="415" viewBox="0 0 750 415">
+  <title>房价与预测。面积一到二，实际房价三百和五百，预测二百和三百。</title>
+  <rect width="100%" height="100%" rx="18" fill="#101f34"/>
+  <g font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#e5f0ff" font-size="16">
+    <text x="135" y="38" fill="#f5f8ff" font-size="21">Housing Prices</text>
+    <text x="509" y="36" fill="#ff956d" font-size="16">实际值</text>
+    <text x="649" y="36" fill="#79c9ff" font-size="16">预测值</text>
+    <path d="M453 24l12 12m0-12l-12 12" stroke="#ff956d" stroke-width="4"/>
+    <path d="M574 30h29" stroke="#79c9ff" stroke-width="4"/>
+    <text x="69" y="334" fill="#a9c3dc" font-size="16">200</text>
+    <path d="M100 328h597" stroke="#2e435b"/>
+    <text x="69" y="253" fill="#a9c3dc" font-size="16">300</text>
+    <path d="M100 247h597" stroke="#2e435b"/>
+    <text x="69" y="172" fill="#a9c3dc" font-size="16">400</text>
+    <path d="M100 166h597" stroke="#2e435b"/>
+    <text x="69" y="91" fill="#a9c3dc" font-size="16">500</text>
+    <path d="M100 85h597" stroke="#2e435b"/>
+    <path d="M156 328L636 247" stroke="#79c9ff" stroke-width="4"/>
+    <path d="M156 247v81m480-243v162" stroke="#c7d4e0" opacity=".7" stroke-dasharray="6 6"/>
+    <path d="M148 239l16 16m0-16l-16 16m480-178l16 16m0-16l-16 16" stroke="#ff956d" stroke-width="4" stroke-linecap="round"/>
+    <text x="213" y="290" fill="#ffcd93" font-size="16">差 100</text>
+    <text x="576" y="171" fill="#ffcd93" font-size="16">差 200</text>
+    <text x="156" y="358" fill="#e4f0ff" font-size="16">1.0</text>
+    <text x="636" y="358" fill="#e4f0ff" font-size="16">2.0</text>
+    <text x="394" y="392" fill="#9fb8d3" font-size="16">面积（千平方英尺）</text>
+    <text transform="translate(26 210) rotate(-90)" fill="#9fb8d3">房价（千美元）</text>
+  </g>
+</svg>

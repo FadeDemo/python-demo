@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"0000000000010000","type":"file","file":"文件与数据交换/文件名与父路径.md","subpath":"#最近的一级从零开始","x":-905,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010001","type":"file","file":"文件与数据交换/路径与工作目录.md","subpath":"#先打印实际查找的位置","x":-240,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010002","type":"file","file":"文件与数据交换/相对路径与跨平台表示.md","subpath":"#去掉共同前缀","x":425,"y":-449,"width":484,"height":305,"color":"5"},
+		{"id":"0000000000010003","type":"file","file":"文件与数据交换/递归筛选文件.md","subpath":"#先找路径，再判断是不是文件","x":-905,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010004","type":"file","file":"文件与数据交换/文件读写.md","subpath":"#逐行处理大文件","x":-240,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010005","type":"file","file":"文件与数据交换/文件对象与读写位置.md","subpath":"#连读三次","x":425,"y":0,"width":484,"height":305,"color":"4"},
+		{"id":"0000000000010006","type":"file","file":"文件与数据交换/定位 JSON 校验错误.md","subpath":"#一条规则检查多大的数据","x":-905,"y":449,"width":484,"height":305,"color":"6"},
+		{"id":"0000000000010007","type":"file","file":"文件与数据交换/JSON 与 JSON Lines.md","subpath":"#看输入是文本还是流","x":-240,"y":449,"width":484,"height":305,"color":"6"},
+		{"id":"0000000000010008","type":"file","file":"文件与数据交换/JSON Schema 校验.md","subpath":"#先校验规则","x":425,"y":449,"width":484,"height":305,"color":"6"}
+	],
+	"edges":[
+		{"id":"0000000000010064","fromNode":"0000000000010001","fromSide":"left","toNode":"0000000000010000","toSide":"right","label":"取父级","color":"5"},
+		{"id":"0000000000010065","fromNode":"0000000000010001","fromSide":"right","toNode":"0000000000010002","toSide":"left","label":"换基准","color":"5"},
+		{"id":"0000000000010066","fromNode":"0000000000010001","fromSide":"bottom","toNode":"0000000000010004","toSide":"top","label":"打开","color":"4"},
+		{"id":"0000000000010067","fromNode":"0000000000010000","fromSide":"bottom","toNode":"0000000000010003","toSide":"top","label":"筛后缀","color":"4"},
+		{"id":"0000000000010068","fromNode":"0000000000010003","fromSide":"right","toNode":"0000000000010004","toSide":"left","label":"逐个读","color":"4"},
+		{"id":"0000000000010069","fromNode":"0000000000010004","fromSide":"right","toNode":"0000000000010005","toSide":"left","label":"读到哪里","color":"4"},
+		{"id":"000000000001006a","fromNode":"0000000000010004","fromSide":"bottom","toNode":"0000000000010007","toSide":"top","label":"解析","color":"6"},
+		{"id":"000000000001006b","fromNode":"0000000000010007","fromSide":"right","toNode":"0000000000010008","toSide":"left","label":"检查约束","color":"6"},
+		{"id":"000000000001006c","fromNode":"0000000000010007","fromSide":"left","toNode":"0000000000010006","toSide":"right","label":"定位字段","color":"6"}
+	]
+}

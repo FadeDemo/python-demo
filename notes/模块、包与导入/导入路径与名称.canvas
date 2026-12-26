@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"000000000000da00","type":"file","file":"模块、包与导入/字节码缓存.md","subpath":"#两次启动与两次导入","x":-927,"y":-539,"width":494,"height":226,"color":"5"},
+		{"id":"000000000000da01","type":"file","file":"解释器/模块搜索与缓存.md","subpath":"#先看实际导入的文件","x":-247,"y":-606,"width":494,"height":360,"color":"5"},
+		{"id":"000000000000da02","type":"file","file":"开发环境/排查模块导入错误.md","subpath":"#先读错误的最后一行","x":433,"y":-539,"width":494,"height":226,"color":"1"},
+		{"id":"000000000000da03","type":"file","file":"模块、包与导入/模块与命名空间.md","subpath":"#两个地方，各有一份名字","x":-927,"y":-113,"width":494,"height":226,"color":"4"},
+		{"id":"000000000000da04","type":"file","file":"模块、包与导入/import 与名称绑定.md","subpath":"#先加载，再绑定","x":-247,"y":-113,"width":494,"height":226,"color":"3"},
+		{"id":"000000000000da05","type":"file","file":"模块、包与导入/用 dir 查看名称.md","subpath":"#看当前作用域还是看模块","x":433,"y":-113,"width":494,"height":226,"color":"4"},
+		{"id":"000000000000da06","type":"file","file":"模块、包与导入/星号导入与公开接口.md","subpath":"#星号选的是哪些名字","x":-927,"y":273,"width":494,"height":226,"color":"6"},
+		{"id":"000000000000da07","type":"file","file":"模块、包与导入/包与子模块.md","subpath":"#顺着名字找到文件","x":-247,"y":273,"width":494,"height":226,"color":"6"},
+		{"id":"000000000000da08","type":"file","file":"模块、包与导入/相对导入实验.md","subpath":"#同一个入口名，两种结果","x":433,"y":273,"width":494,"height":226,"color":"6"}
+	],
+	"edges":[
+		{"id":"000000000000db00","fromNode":"000000000000da04","fromSide":"top","toNode":"000000000000da01","toSide":"bottom","label":"查找模块","color":"5"},
+		{"id":"000000000000db01","fromNode":"000000000000da01","fromSide":"left","toNode":"000000000000da00","toSide":"right","label":"磁盘缓存","color":"5"},
+		{"id":"000000000000db02","fromNode":"000000000000da01","fromSide":"right","toNode":"000000000000da02","toSide":"left","label":"找不到","color":"1"},
+		{"id":"000000000000db03","fromNode":"000000000000da04","fromSide":"left","toNode":"000000000000da03","toSide":"right","label":"绑定到哪","color":"4"},
+		{"id":"000000000000db04","fromNode":"000000000000da04","fromSide":"right","toNode":"000000000000da05","toSide":"left","label":"查名字","color":"4"},
+		{"id":"000000000000db05","fromNode":"000000000000da04","fromSide":"bottom","toNode":"000000000000da07","toSide":"top","label":"进入包","color":"6"},
+		{"id":"000000000000db06","fromNode":"000000000000da07","fromSide":"left","toNode":"000000000000da06","toSide":"right","label":"导出","color":"6"},
+		{"id":"000000000000db07","fromNode":"000000000000da07","fromSide":"right","toNode":"000000000000da08","toSide":"left","label":"相对导入","color":"6"},
+		{"id":"000000000000db08","fromNode":"000000000000da03","fromSide":"bottom","toNode":"000000000000da06","toSide":"top","label":"筛选名字","color":"4"}
+	]
+}

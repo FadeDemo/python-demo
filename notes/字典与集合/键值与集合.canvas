@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"000000000000a603","type":"file","file":"字典与集合/字典推导式.md","subpath":"#把原数和平方配成一对","x":-949,"y":-635,"width":518,"height":326,"color":"5"},
+		{"id":"000000000000a601","type":"file","file":"字典与集合/字典方法速查.md","subpath":"#用 items 一次取出两项","x":-259,"y":-635,"width":518,"height":326,"color":"5"},
+		{"id":"000000000000a602","type":"file","file":"字典与集合/字典合并与更新.md","subpath":"#右边的值覆盖左边","x":431,"y":-635,"width":518,"height":326,"color":"5"},
+		{"id":"000000000000a604","type":"file","file":"字典与集合/键存在性判断.md","subpath":"#计数为零也算出现过","x":-949,"y":-163,"width":518,"height":326,"color":"5"},
+		{"id":"000000000000a600","type":"file","file":"字典与集合/字典基础.md","subpath":"#按名字找号码","x":-259,"y":-163,"width":518,"height":326,"color":"6"},
+		{"id":"000000000000a607","type":"file","file":"字典与集合/集合运算.md","subpath":"#差集要看方向","x":431,"y":-163,"width":518,"height":326,"color":"4"},
+		{"id":"000000000000a606","type":"file","file":"字典与集合/集合添加元素.md","subpath":"#整个加入还是逐个加入","x":-949,"y":309,"width":518,"height":326,"color":"4"},
+		{"id":"000000000000a608","type":"file","file":"字典与集合/可哈希性.md","subpath":"#列表当键会报错","x":-259,"y":309,"width":518,"height":326,"color":"6"},
+		{"id":"000000000000a605","type":"file","file":"字典与集合/集合基础.md","subpath":"#数一数有几种水果","x":431,"y":309,"width":518,"height":326,"color":"4"}
+	],
+	"edges":[
+		{"id":"000000000000b601","fromNode":"000000000000a600","fromSide":"left","toNode":"000000000000a604","toSide":"right","label":"先查再写","color":"5"},
+		{"id":"000000000000b602","fromNode":"000000000000a600","fromSide":"top","toNode":"000000000000a601","toSide":"bottom","label":"遍历键值对","color":"5"},
+		{"id":"000000000000b603","fromNode":"000000000000a601","fromSide":"left","toNode":"000000000000a603","toSide":"right","label":"逐项转换","color":"5"},
+		{"id":"000000000000b604","fromNode":"000000000000a601","fromSide":"right","toNode":"000000000000a602","toSide":"left","label":"批量写入","color":"5"},
+		{"id":"000000000000b605","fromNode":"000000000000a604","fromSide":"top","toNode":"000000000000a603","toSide":"bottom","label":"重复键覆盖","color":"5"},
+		{"id":"000000000000b606","fromNode":"000000000000a600","fromSide":"right","toNode":"000000000000a607","toSide":"left","label":"比较两组键","color":"4"},
+		{"id":"000000000000b607","fromNode":"000000000000a607","fromSide":"top","toNode":"000000000000a602","toSide":"bottom","label":"先检查差异","color":"5"},
+		{"id":"000000000000b608","fromNode":"000000000000a600","fromSide":"bottom","toNode":"000000000000a608","toSide":"top","label":"键的要求","color":"6"},
+		{"id":"000000000000b609","fromNode":"000000000000a604","fromSide":"bottom","toNode":"000000000000a606","toSide":"top","label":"登记见过的键","color":"4"},
+		{"id":"000000000000b60a","fromNode":"000000000000a608","fromSide":"left","toNode":"000000000000a606","toSide":"right","label":"检查新元素","color":"4"},
+		{"id":"000000000000b60b","fromNode":"000000000000a605","fromSide":"left","toNode":"000000000000a608","toSide":"right","label":"元素的要求","color":"6"},
+		{"id":"000000000000b60c","fromNode":"000000000000a605","fromSide":"top","toNode":"000000000000a607","toSide":"bottom","label":"比较两组元素","color":"4"}
+	]
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 340" role="img" aria-labelledby="t d">
+  <title id="t">main.py 的五级父路径</title>
+  <desc id="d">从 src 开始向上依次数到 project、user、home 和根目录，下标从零到四。</desc>
+  <rect width="710" height="340" rx="18" fill="#10273c"/>
+  <g font-family="ui-monospace, monospace" font-size="17" fill="#e5f8ff">
+    <g transform="translate(32 18)">
+      <rect width="144" height="38" rx="8" fill="#1c4c5e" stroke="#64cebd"/>
+      <text x="16" y="25">/</text>
+      <text x="168" y="25" fill="#99ecdb">p.parents[4]</text>
+    </g>
+    <g transform="translate(95 70)">
+      <path d="M-40 -14V19H0" stroke="#77adc7" stroke-width="2" fill="none"/>
+      <rect width="144" height="38" rx="8" fill="#1c4c5e" stroke="#64cebd"/>
+      <text x="16" y="25">home</text>
+      <text x="168" y="25" fill="#99ecdb">p.parents[3]</text>
+    </g>
+    <g transform="translate(158 122)">
+      <path d="M-40 -14V19H0" stroke="#77adc7" stroke-width="2" fill="none"/>
+      <rect width="144" height="38" rx="8" fill="#1c4c5e" stroke="#64cebd"/>
+      <text x="16" y="25">user</text>
+      <text x="168" y="25" fill="#99ecdb">p.parents[2]</text>
+    </g>
+    <g transform="translate(221 174)">
+      <path d="M-40 -14V19H0" stroke="#77adc7" stroke-width="2" fill="none"/>
+      <rect width="144" height="38" rx="8" fill="#1c4c5e" stroke="#64cebd"/>
+      <text x="16" y="25">project</text>
+      <text x="168" y="25" fill="#99ecdb">p.parents[1]</text>
+    </g>
+    <g transform="translate(284 226)">
+      <path d="M-40 -14V19H0" stroke="#77adc7" stroke-width="2" fill="none"/>
+      <rect width="144" height="38" rx="8" fill="#1c4c5e" stroke="#64cebd"/>
+      <text x="16" y="25">src</text>
+      <text x="168" y="25" fill="#99ecdb">p.parents[0] = p.parent</text>
+    </g>
+    <g transform="translate(347 278)">
+      <path d="M-40 -14V19H0" stroke="#77adc7" stroke-width="2" fill="none"/>
+      <rect width="144" height="38" rx="8" fill="#845737" stroke="#ffc492"/>
+      <text x="16" y="25">main.py</text>
+      <text x="168" y="25" fill="#ffce94">p.name</text>
+    </g>
+  </g>
+</svg>

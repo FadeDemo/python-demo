@@ -1,0 +1,28 @@
+{
+	"nodes":[
+		{"id":"000000000000a809","type":"file","file":"函数与参数/文档字符串.md","subpath":"#第一条语句写给谁看","x":-1012,"y":-1051,"width":568,"height":364,"color":"4"},
+		{"id":"000000000000a800","type":"file","file":"函数与参数/函数基础.md","subpath":"#打印的内容和返回值分开看","x":-284,"y":-1051,"width":568,"height":364,"color":"5"},
+		{"id":"000000000000a80a","type":"file","file":"函数与参数/函数注解.md","subpath":"#先看实际返回的对象","x":444,"y":-1051,"width":568,"height":364,"color":"4"},
+		{"id":"000000000000a802","type":"file","file":"函数与参数/默认参数.md","subpath":"#连续调用三次","x":-1012,"y":-549,"width":568,"height":442,"color":"2"},
+		{"id":"000000000000a801","type":"file","file":"函数与参数/位置参数与关键字参数.md","subpath":"#先看每个值给了谁","x":-284,"y":-510,"width":568,"height":364,"color":"5"},
+		{"id":"000000000000a803","type":"file","file":"函数与参数/特殊参数.md","subpath":"#从两条分界线读起","x":444,"y":-510,"width":568,"height":364,"color":"5"},
+		{"id":"000000000000a807","type":"file","file":"函数与参数/变量作用域.md","subpath":"#能读到外层的 count","x":-1012,"y":51,"width":568,"height":378,"color":"2"},
+		{"id":"000000000000a805","type":"file","file":"函数与参数/实参解包.md","subpath":"#两个数分别传给 range","x":-284,"y":51,"width":568,"height":378,"color":"5"},
+		{"id":"000000000000a804","type":"file","file":"函数与参数/可变长参数.md","subpath":"#配料和店铺信息分开收","x":444,"y":5,"width":568,"height":470,"color":"5"},
+		{"id":"000000000000a808","type":"file","file":"函数与参数/闭包.md","subpath":"#连续三次得到 1、2、3","x":-1012,"y":587,"width":568,"height":464,"color":"6"},
+		{"id":"000000000000a806","type":"file","file":"函数与参数/Lambda 表达式.md","subpath":"#按第二列排序","x":-284,"y":637,"width":568,"height":364,"color":"6"}
+	],
+	"edges":[
+		{"id":"000000000000b801","fromNode":"000000000000a800","fromSide":"left","toNode":"000000000000a809","toSide":"right","label":"写说明","color":"4"},
+		{"id":"000000000000b802","fromNode":"000000000000a800","fromSide":"right","toNode":"000000000000a80a","toSide":"left","label":"标返回值","color":"4"},
+		{"id":"000000000000b803","fromNode":"000000000000a800","fromSide":"bottom","toNode":"000000000000a801","toSide":"top","label":"传实参","color":"5"},
+		{"id":"000000000000b804","fromNode":"000000000000a801","fromSide":"left","toNode":"000000000000a802","toSide":"right","label":"省略参数","color":"2"},
+		{"id":"000000000000b805","fromNode":"000000000000a801","fromSide":"right","toNode":"000000000000a803","toSide":"left","label":"限制传法","color":"5"},
+		{"id":"000000000000b806","fromNode":"000000000000a801","fromSide":"bottom","toNode":"000000000000a805","toSide":"top","label":"展开容器","color":"5"},
+		{"id":"000000000000b807","fromNode":"000000000000a803","fromSide":"bottom","toNode":"000000000000a804","toSide":"top","label":"多余实参","color":"5"},
+		{"id":"000000000000b808","fromNode":"000000000000a804","fromSide":"left","toNode":"000000000000a805","toSide":"right","label":"解包传入","color":"5"},
+		{"id":"000000000000b809","fromNode":"000000000000a802","fromSide":"bottom","toNode":"000000000000a807","toSide":"top","label":"查找名字","color":"2"},
+		{"id":"000000000000b80a","fromNode":"000000000000a807","fromSide":"bottom","toNode":"000000000000a808","toSide":"top","label":"保留状态","color":"6"},
+		{"id":"000000000000b80b","fromNode":"000000000000a806","fromSide":"left","toNode":"000000000000a808","toSide":"right","label":"引用外层","color":"6"}
+	]
+}

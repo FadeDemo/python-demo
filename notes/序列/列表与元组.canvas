@@ -1,0 +1,26 @@
+{
+	"nodes":[
+		{"id":"000000000000a508","type":"file","file":"序列/序列解包.md","subpath":"#把中间留给星号","x":-896,"y":-627,"width":472,"height":314,"color":"5"},
+		{"id":"000000000000a507","type":"file","file":"序列/元组.md","subpath":"#一个元素也要留逗号","x":-252,"y":-627,"width":504,"height":314,"color":"5"},
+		{"id":"000000000000a500","type":"file","file":"序列/序列基础.md","subpath":"#同样切一段","x":424,"y":-630,"width":472,"height":320,"color":"5"},
+		{"id":"000000000000a504","type":"file","file":"序列/列表推导式.md","subpath":"#先筛选，再求平方","x":-896,"y":-157,"width":472,"height":314,"color":"4"},
+		{"id":"000000000000a505","type":"file","file":"序列/列表排序.md","subpath":"#同分按哪个字段排","x":-252,"y":-157,"width":504,"height":314,"color":"6"},
+		{"id":"000000000000a501","type":"file","file":"序列/列表基础.md","subpath":"#用加号合并","x":424,"y":-157,"width":472,"height":314,"color":"4"},
+		{"id":"000000000000a503","type":"file","file":"序列/赋值与拷贝.md","subpath":"#两个名字指向哪一个列表","x":-896,"y":313,"width":472,"height":314,"color":"6"},
+		{"id":"000000000000a502","type":"file","file":"序列/列表方法速查.md","subpath":"#追加一个还是展开一批","x":-252,"y":313,"width":504,"height":314,"color":"4"},
+		{"id":"000000000000a506","type":"file","file":"序列/列表作为栈.md","subpath":"#栈顶在列表末尾","x":424,"y":313,"width":472,"height":314,"color":"4"}
+	],
+	"edges":[
+		{"id":"000000000000b501","fromNode":"000000000000a500","fromSide":"left","toNode":"000000000000a507","toSide":"right","label":"固定字段","color":"5"},
+		{"id":"000000000000b502","fromNode":"000000000000a507","fromSide":"left","toNode":"000000000000a508","toSide":"right","label":"拆开","color":"5"},
+		{"id":"000000000000b503","fromNode":"000000000000a508","fromSide":"bottom","toNode":"000000000000a504","toSide":"top","label":"逐项解包","color":"4"},
+		{"id":"000000000000b504","fromNode":"000000000000a507","fromSide":"bottom","toNode":"000000000000a505","toSide":"top","label":"作为排序键","color":"6"},
+		{"id":"000000000000b505","fromNode":"000000000000a500","fromSide":"bottom","toNode":"000000000000a501","toSide":"top","label":"用列表","color":"4"},
+		{"id":"000000000000b506","fromNode":"000000000000a501","fromSide":"left","toNode":"000000000000a505","toSide":"right","label":"多键排序","color":"6"},
+		{"id":"000000000000b507","fromNode":"000000000000a504","fromSide":"bottom","toNode":"000000000000a503","toSide":"top","label":"行是否共用","color":"6"},
+		{"id":"000000000000b508","fromNode":"000000000000a502","fromSide":"left","toNode":"000000000000a503","toSide":"right","label":"复制","color":"6"},
+		{"id":"000000000000b509","fromNode":"000000000000a502","fromSide":"right","toNode":"000000000000a506","toSide":"left","label":"末尾取放","color":"4"},
+		{"id":"000000000000b50a","fromNode":"000000000000a501","fromSide":"bottom","toNode":"000000000000a506","toSide":"top","label":"后进先出","color":"4"},
+		{"id":"000000000000b50b","fromNode":"000000000000a505","fromSide":"bottom","toNode":"000000000000a502","toSide":"top","label":"查 sort","color":"4"}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"000000000000a407","type":"file","file":"字符串与文本/字节串与字符编码.md","subpath":"#两个字占几个字节","x":-885,"y":-603,"width":460,"height":286,"color":"5"},
+		{"id":"000000000000a400","type":"file","file":"字符串与文本/字符串基础.md","subpath":"#下标和切片","x":-268,"y":-603,"width":536,"height":286,"color":"5"},
+		{"id":"000000000000a403","type":"file","file":"字符串与文本/str 与 repr 的区别.md","subpath":"#引号和反斜杠去哪了","x":425,"y":-603,"width":460,"height":286,"color":"5"},
+		{"id":"000000000000a404","type":"file","file":"字符串与文本/字符串查找与判断.md","subpath":"#只查有没有","x":-885,"y":-143,"width":460,"height":286,"color":"4"},
+		{"id":"000000000000a408","type":"file","file":"字符串与文本/字符串与文本.md","subpath":"#处理一行日志","x":-272,"y":-157,"width":544,"height":314,"color":"3"},
+		{"id":"000000000000a405","type":"file","file":"字符串与文本/字符串拆分与拼接.md","subpath":"#拆行后还原文本","x":425,"y":-148,"width":460,"height":296,"color":"4"},
+		{"id":"000000000000a401","type":"file","file":"字符串与文本/字符串格式化.md","subpath":"#同一份数据填两种模板","x":-885,"y":312,"width":460,"height":296,"color":"6"},
+		{"id":"000000000000a402","type":"file","file":"字符串与文本/f-string 详解.md","subpath":"#给两列加上边界","x":-268,"y":320,"width":536,"height":280,"color":"6"},
+		{"id":"000000000000a406","type":"file","file":"字符串与文本/字符串清洗与替换.md","subpath":"#前缀怎么删过头了","x":425,"y":302,"width":460,"height":316,"color":"4"}
+	],
+	"edges":[
+		{"id":"000000000000b401","fromNode":"000000000000a407","fromSide":"right","toNode":"000000000000a400","toSide":"left","label":"解码","color":"5"},
+		{"id":"000000000000b402","fromNode":"000000000000a400","fromSide":"right","toNode":"000000000000a403","toSide":"left","label":"看表示","color":"5"},
+		{"id":"000000000000b403","fromNode":"000000000000a400","fromSide":"bottom","toNode":"000000000000a408","toSide":"top","label":"处理文本","color":"3"},
+		{"id":"000000000000b404","fromNode":"000000000000a408","fromSide":"left","toNode":"000000000000a404","toSide":"right","label":"筛选","color":"4"},
+		{"id":"000000000000b405","fromNode":"000000000000a408","fromSide":"right","toNode":"000000000000a405","toSide":"left","label":"拆行","color":"4"},
+		{"id":"000000000000b406","fromNode":"000000000000a405","fromSide":"bottom","toNode":"000000000000a406","toSide":"top","label":"去前缀","color":"4"},
+		{"id":"000000000000b407","fromNode":"000000000000a408","fromSide":"bottom","toNode":"000000000000a402","toSide":"top","label":"排版输出","color":"6"},
+		{"id":"000000000000b408","fromNode":"000000000000a402","fromSide":"left","toNode":"000000000000a401","toSide":"right","label":"换模板","color":"6"}
+	]
+}

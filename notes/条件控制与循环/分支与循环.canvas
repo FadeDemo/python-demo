@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"000000000000a704","type":"file","file":"条件控制与循环/类模式与嵌套匹配.md","subpath":"#括号里没写参数","x":-943,"y":-901,"width":522,"height":350,"color":"6"},
+		{"id":"000000000000a703","type":"file","file":"条件控制与循环/模式匹配.md","subpath":"#只执行第一个匹配的分支","x":-261,"y":-901,"width":522,"height":350,"color":"6"},
+		{"id":"000000000000a702","type":"file","file":"条件控制与循环/条件表达式.md","subpath":"#先检查分母","x":421,"y":-901,"width":522,"height":350,"color":"2"},
+		{"id":"000000000000a70a","type":"file","file":"条件控制与循环/遍历技巧.md","subpath":"#从 1 编号会跳过第一项吗","x":-943,"y":-417,"width":522,"height":350,"color":"5"},
+		{"id":"000000000000a700","type":"file","file":"条件控制与循环/条件判断.md","subpath":"#只走第一个成立的分支","x":-261,"y":-417,"width":522,"height":350,"color":"2"},
+		{"id":"000000000000a701","type":"file","file":"条件控制与循环/布尔运算与短路求值.md","subpath":"#返回最后求值的那一项","x":421,"y":-417,"width":522,"height":350,"color":"2"},
+		{"id":"000000000000a707","type":"file","file":"条件控制与循环/range 函数.md","subpath":"#终点不包含在内","x":-943,"y":67,"width":522,"height":350,"color":"5"},
+		{"id":"000000000000a705","type":"file","file":"条件控制与循环/for 循环.md","subpath":"#每次拿到一个元素","x":-261,"y":67,"width":522,"height":350,"color":"5"},
+		{"id":"000000000000a706","type":"file","file":"条件控制与循环/while 循环.md","subpath":"#先判断，再进入循环体","x":421,"y":67,"width":522,"height":350,"color":"5"},
+		{"id":"000000000000a709","type":"file","file":"条件控制与循环/循环中的 else.md","subpath":"#先看 else 和谁对齐","x":-943,"y":551,"width":522,"height":350,"color":"3"},
+		{"id":"000000000000a708","type":"file","file":"条件控制与循环/循环控制.md","subpath":"#换掉一行看结果","x":-261,"y":551,"width":522,"height":350,"color":"3"},
+		{"id":"000000000000a70b","type":"file","file":"条件控制与循环/海象运算符.md","subpath":"#读取一次，用两次","x":421,"y":551,"width":522,"height":350,"color":"5"}
+	],
+	"edges":[
+		{"id":"000000000000b701","fromNode":"000000000000a700","fromSide":"top","toNode":"000000000000a703","toSide":"bottom","label":"按结构判断","color":"6"},
+		{"id":"000000000000b702","fromNode":"000000000000a703","fromSide":"left","toNode":"000000000000a704","toSide":"right","label":"匹配属性","color":"6"},
+		{"id":"000000000000b703","fromNode":"000000000000a700","fromSide":"right","toNode":"000000000000a701","toSide":"left","label":"测试真值","color":"2"},
+		{"id":"000000000000b704","fromNode":"000000000000a701","fromSide":"top","toNode":"000000000000a702","toSide":"bottom","label":"按需求值","color":"2"},
+		{"id":"000000000000b705","fromNode":"000000000000a700","fromSide":"bottom","toNode":"000000000000a705","toSide":"top","label":"逐项筛选","color":"5"},
+		{"id":"000000000000b706","fromNode":"000000000000a701","fromSide":"bottom","toNode":"000000000000a706","toSide":"top","label":"检查条件","color":"5"},
+		{"id":"000000000000b707","fromNode":"000000000000a707","fromSide":"top","toNode":"000000000000a70a","toSide":"bottom","label":"下标与编号","color":"5"},
+		{"id":"000000000000b708","fromNode":"000000000000a707","fromSide":"right","toNode":"000000000000a705","toSide":"left","label":"指定范围","color":"5"},
+		{"id":"000000000000b709","fromNode":"000000000000a705","fromSide":"right","toNode":"000000000000a706","toSide":"left","label":"何时停","color":"5"},
+		{"id":"000000000000b70a","fromNode":"000000000000a705","fromSide":"bottom","toNode":"000000000000a708","toSide":"top","label":"跳过或退出","color":"3"},
+		{"id":"000000000000b70b","fromNode":"000000000000a708","fromSide":"left","toNode":"000000000000a709","toSide":"right","label":"提前退出","color":"3"},
+		{"id":"000000000000b70c","fromNode":"000000000000a707","fromSide":"bottom","toNode":"000000000000a709","toSide":"top","label":"空范围","color":"3"},
+		{"id":"000000000000b70d","fromNode":"000000000000a706","fromSide":"bottom","toNode":"000000000000a70b","toSide":"top","label":"边读边判断","color":"5"}
+	]
+}
