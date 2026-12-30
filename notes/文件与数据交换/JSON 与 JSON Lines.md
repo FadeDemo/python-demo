@@ -67,7 +67,7 @@ with out.open("x", encoding="utf-8") as f:
     json.dump(records, f, ensure_ascii=False, indent=2)
 ```
 
-`json.loads('{"name": "Alice", "age": 25, "is_student": false}')` 返回字典。
+`json.loads('{"name": "Alice", "age": 25, "is_student": false}')` 返回字典，直接用 `data[key]` 访问不存在的键会抛出 `KeyError`；可选字段先用 `in` 检查或改用 `get`，见[[键存在性判断#缺键时要不要写回|缺键处理]]。
 若要继续从 `user` 取 `email`，先区分[[键存在性判断#从 JSON 里连取两层|缺键、null 和类型不符]]。
 
 ## 一行一条的 JSON Lines

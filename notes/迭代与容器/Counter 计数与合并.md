@@ -17,6 +17,9 @@ cssclasses:
 
 ```pycon
 >>> from collections import Counter
+>>> empty = Counter()
+>>> empty, len(empty), bool(empty)
+(Counter(), 0, False)
 >>> c = Counter(["a", "b", "a"])
 >>> c["z"], "z" in c, c.get("z")
 (0, False, None)
@@ -28,7 +31,7 @@ cssclasses:
 ['a', 'a', 'b']
 ```
 
-`Counter` 是 `dict` 的子类，键需要[[可哈希性|可哈希]]。
+`Counter` 是 `dict` 的子类，键需要[[可哈希性|可哈希]]。不传参数会创建一个空 `Counter`，之后再通过下标赋值或 `update` 累加。
 `c["z"]` 读出零但不会自动插入。`update` 累加计数，`subtract` 可以留下零和负值。
 `elements` 按正整数次数重复元素，`total` 自 3.10 起可用。`most_common` 在次数相同时保留首次出现的顺序。
 
