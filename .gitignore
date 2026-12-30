@@ -35,7 +35,14 @@ htmlcov/
 .vscode/*
 !.vscode/settings.json
 
+# Agent temporary files
+/.agent-tmp/
+
 # Local Obsidian settings and open panes
 /notes/.obsidian/app.json
 /notes/.obsidian/core-plugins.json
 /notes/.obsidian/workspace*.json
+
+# Local Obsidian community plugins and settings
+/notes/.obsidian/community-plugins.json
+/notes/.obsidian/plugins/
